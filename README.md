@@ -48,12 +48,15 @@ score = (adjWR - baseWR) + (adjKD - baseKD) * 12
 - Mapa sem entrada no playbook cai no `default`.
 - **Pendente/upgrade:** callouts específicos por site exigem uma rodada de pesquisa por mapa antes de entrar.
 
-## Jogadores carregados (coleta de 14/11/2026, os três completos: kill feed + mapas por operador)
-- **superallfa** — Y11S3 (em andamento, Prata I, 2.436 RP; pico 2.915 = Ouro I) · Y11S2 (fechada) · Y11S1 · Y10S4. Meta: Platina.
-- **laprufer** — Y11S3 (em andamento, Platina III, 3.232 RP; pico 3.658 = Esmeralda IV) · Y11S2 (fechada) · Y11S1.
-- **brunoprufer** — Y11S3 (em andamento, Esmeralda IV, 3.600 RP; pico 3.711 = Esmeralda III) · Y11S2 (fechada) · Y11S1.
-- Os três têm, na Y11S3, o kill feed das partidas (diagnóstico round a round no Coach) e o mapa de cada um dos
-  10 operadores mais jogados (card do mapa com o histórico real do jogador). Season fechada segue só com os números do tracker.
+## Jogadores carregados (coleta de 13/12/2026, os três completos: kill feed + mapas por operador)
+- **superallfa** — Y11S4 (em andamento, Platina V, 3.039 RP) · Y11S3 (fechada, Ouro I, 2.970 RP; pico 3.008 = Platina V) · Y11S2 · Y11S1 · Y10S4. Meta: Platina.
+- **laprufer** — Y11S4 (em andamento, Platina IV, 3.135 RP) · Y11S3 (fechada, Platina III, 3.208 RP; pico 3.658 = Esmeralda IV) · Y11S2 · Y11S1.
+- **brunoprufer** — Y11S4 (em andamento, Esmeralda V, 3.524 RP; pico 3.720 = Esmeralda III) · Y11S3 (fechada, Esmeralda II, 3.870 RP; pico 3.936 = Esmeralda I) · Y11S2 · Y11S1.
+- Os três têm, na Y11S3 e na Y11S4, o kill feed das partidas (diagnóstico round a round no Coach) e o mapa de cada um dos
+  10 operadores mais jogados (card do mapa com o histórico real do jogador). Y11S2 segue só com os números do tracker.
+- **Y11S4 = só o Flex.** Desde a Y11S4 o ranqueado tem duas filas, Solo/Duo e Flex, cada uma com seu rank. O filtro
+  `playlist=ranked` do tracker devolve o Flex (a fila do trio); as partidas de Solo/Duo não entram no app.
+  A lista de partidas ainda traz algumas marcadas só "Ranked", sem RP, que o tracker não conta em nenhuma das duas.
 
 ## Telas / features
 Início (KPIs + rank + deltas, falta pro próximo rank, forma recente, "o que mudou desde {season}", plano de jogo) ·
@@ -157,7 +160,7 @@ botão com alvo de toque ≥ 40 px; texto de leitura ≥ 11 px (10 px só em ró
 ## Como atualizar (coleta → ingest → build)
 1. **Coletar** no r6.tracker.network (o Claude faz pelo navegador do app; o Cloudflare bloqueia fetch direto).
    Cada página traz os dados em `window.__INITIAL_STATE__`. Esperar 3–5 s entre páginas, senão cai no "Just a moment...".
-   Season na URL: Y10S4=40, Y11S1=41, Y11S2=42, Y11S3=43 (abriu em 01/09/2026).
+   Season na URL: Y10S4=40, Y11S1=41, Y11S2=42, Y11S3=43 (abriu em 01/09/2026), Y11S4=44 (abriu em 01/12/2026).
    ```
    /r6siege/profile/psn/<perfil>/overview                                         → raw/<data>_overview.json
    /r6siege/profile/psn/<perfil>/maps?season=NN&gamemode=pvp_ranked&playlist=ranked      → raw/<data>_sNN_maps.json
