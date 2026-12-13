@@ -32,11 +32,16 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 PLAYERS = os.path.join(HERE, "players")
 
-SEASONS = {41: ("Y11S1", "Silent Hunt"), 42: ("Y11S2", "System Override"), 43: ("Y11S3", "Split Fire")}
-CURRENT = 43
+SEASONS = {41: ("Y11S1", "Silent Hunt"), 42: ("Y11S2", "System Override"), 43: ("Y11S3", "Split Fire"),
+           44: ("Y11S4", "Vital Signal")}
+CURRENT = 44
 # A Y11S3 abriu em 01/09/2026 (a última partida da Y11S2 no histórico é 01/09 02:36 UTC).
-# Partida antes disso conta como Y11S2: o histórico coletado só cobre ~1 mês antes.
-SEASON_START = {43: "2026-09-01T12"}
+# A Y11S4 abriu em 01/12/2026 (última partida da Y11S3: 30/11; colocação da Y11S4 a partir de 02/12 00:16 UTC).
+# Partida antes da primeira abertura conhecida conta como a season anterior a ela.
+SEASON_START = {43: "2026-09-01T12", 44: "2026-12-01T12"}
+# A partir da Y11S4 o ranqueado tem duas filas (Solo/Duo e Flex, cada uma com seu rank).
+# A coleta usa o filtro "ranked" do tracker, que é o Flex (a fila do trio).
+FLEX_FROM = 44
 
 HARD_BREACH = {"Thermite", "Hibana", "Ace", "Maverick"}
 STATES = {"5v4", "4v5", "4v4", "5v3", "3v5", "3v3", "2v2"}  # placares de vivos (1ª vez que o round chega neles)
@@ -55,7 +60,10 @@ def load(path):
 
 
 def season_of(ts):
-    return CURRENT if ts >= SEASON_START[CURRENT] else CURRENT - 1
+    for sn in sorted(SEASON_START, reverse=True):
+        if ts >= SEASON_START[sn]:
+            return sn
+    return min(SEASON_START) - 1
 
 
 def pct(a, b, dec=1):
@@ -934,10 +942,11 @@ def main(date):
             srows = [r for r in matches if r["season"] == sn]
             code, label = SEASONS[sn]
             last = max((r["timestamp"] for r in srows), default=None)
+            fila = "ranqueada Flex" if sn >= FLEX_FROM else "ranqueada"
             if sn == CURRENT:
-                basis = f"só {code} (em andamento, até {last[8:10]}/{last[5:7]}), ranqueada" if last else f"só {code} (em andamento), ranqueada"
+                basis = f"só {code} (em andamento, até {last[8:10]}/{last[5:7]}), {fila}" if last else f"só {code} (em andamento), {fila}"
             else:
-                basis = f"só {code} (fechada), ranqueada"
+                basis = f"só {code} (fechada), {fila}"
             snap = {"date": date, "season": code, "seasonOrder": sn, "seasonLabel": label, "basis": basis,
                     "kpis": k, "operatorsDef": d_list, "operatorsAtk": a_list, "operatorsCut": cut, "opsAll": ops_all(op_rows),
                     "maps": maps_of(maps_rows, opmaps, {**side_all, **op_side}),

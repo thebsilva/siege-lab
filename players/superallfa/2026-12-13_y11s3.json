@@ -1,90 +1,91 @@
 {
-  "date": "2026-11-14",
+  "date": "2026-12-13",
   "season": "Y11S3",
   "seasonOrder": 43,
   "seasonLabel": "Split Fire",
-  "basis": "só Y11S3 (em andamento, até 14/11), ranqueada",
+  "basis": "só Y11S3 (fechada), ranqueada",
   "kpis": {
-    "matches": 164,
-    "wins": 65,
-    "losses": 97,
-    "winRate": 39.6,
-    "kd": 0.87,
-    "peakRP": 2915,
-    "latestRP": 2436
+    "matches": 205,
+    "wins": 91,
+    "losses": 112,
+    "winRate": 44.4,
+    "kd": 0.9,
+    "peakRP": 3008,
+    "latestRP": 2970
   },
   "operatorsDef": [
     {
+      "name": "Solis",
+      "wr": 59,
+      "kd": 0.82,
+      "rounds": 37,
+      "tag": "",
+      "star": true
+    },
+    {
       "name": "Wamai",
-      "wr": 52,
-      "kd": 1.05,
-      "rounds": 182,
-      "tag": "main · 182 rds"
+      "wr": 53,
+      "kd": 1.02,
+      "rounds": 192,
+      "tag": "main · 192 rds"
     },
     {
       "name": "Tachanka",
-      "wr": 59,
-      "kd": 0.9,
-      "rounds": 17,
+      "wr": 56,
+      "kd": 0.88,
+      "rounds": 25,
       "tag": ""
     },
     {
       "name": "Clash",
-      "wr": 58,
+      "wr": 60,
       "kd": 0.33,
-      "rounds": 24,
+      "rounds": 25,
       "tag": ""
     },
     {
-      "name": "Kaid",
-      "wr": 47,
-      "kd": 0.8,
-      "rounds": 15,
-      "tag": ""
-    },
-    {
-      "name": "Bandit",
-      "wr": 50,
-      "kd": 1.71,
-      "rounds": 12,
+      "name": "Doc",
+      "wr": 49,
+      "kd": 1.09,
+      "rounds": 102,
       "tag": ""
     }
   ],
   "operatorsAtk": [
     {
-      "name": "Twitch",
-      "wr": 60,
-      "kd": 1.67,
-      "rounds": 15,
+      "name": "Osa",
+      "wr": 72,
+      "kd": 1.45,
+      "rounds": 25,
       "tag": "",
       "star": true
     },
     {
-      "name": "Thatcher",
-      "wr": 52,
-      "kd": 1.54,
-      "rounds": 33,
+      "name": "Kali",
+      "wr": 58,
+      "kd": 1.22,
+      "rounds": 19,
+      "tag": ""
+    },
+    {
+      "name": "Twitch",
+      "wr": 55,
+      "kd": 1.25,
+      "rounds": 20,
       "tag": ""
     },
     {
       "name": "Rauora",
-      "wr": 48,
-      "kd": 1.25,
-      "rounds": 126,
-      "tag": "main · 126 rds"
+      "wr": 49,
+      "kd": 1.28,
+      "rounds": 133,
+      "tag": "main · 133 rds"
     },
     {
-      "name": "Nomad",
-      "wr": 48,
-      "kd": 0.75,
-      "rounds": 21,
-      "tag": ""
-    },
-    {
-      "name": "Deimos",
-      "wr": 46,
-      "kd": 0.61,
-      "rounds": 82,
+      "name": "Thatcher",
+      "wr": 50,
+      "kd": 1.39,
+      "rounds": 40,
       "tag": ""
     }
   ],
@@ -92,30 +93,30 @@
     {
       "name": "Mute",
       "wr": 43,
-      "kd": 0.48,
-      "rounds": 79,
-      "tag": "79 rds"
-    },
-    {
-      "name": "Doc",
-      "wr": 35,
-      "kd": 0.73,
-      "rounds": 57,
-      "tag": "57 rds"
+      "kd": 0.49,
+      "rounds": 93,
+      "tag": "93 rds"
     },
     {
       "name": "Thermite",
-      "wr": 39,
-      "kd": 0.96,
+      "wr": 42,
+      "kd": 0.9,
+      "rounds": 48,
+      "tag": "48 rds"
+    },
+    {
+      "name": "Ying",
+      "wr": 32,
+      "kd": 0.74,
       "rounds": 41,
       "tag": "41 rds"
     },
     {
-      "name": "Ying",
-      "wr": 34,
-      "kd": 0.67,
-      "rounds": 35,
-      "tag": "35 rds"
+      "name": "Dokkaebi",
+      "wr": 30,
+      "kd": 0.35,
+      "rounds": 23,
+      "tag": "23 rds"
     },
     {
       "name": "Zero",
@@ -129,136 +130,168 @@
     {
       "n": "Wamai",
       "s": "d",
-      "r": 182,
-      "w": 95,
-      "k": 136,
-      "d": 129,
-      "a": 35,
-      "hs": 69,
-      "fb": 24,
+      "r": 192,
+      "w": 101,
+      "k": 140,
+      "d": 137,
+      "a": 37,
+      "hs": 71,
+      "fb": 25,
       "fd": 11,
       "cw": 5,
-      "cl": 19,
-      "m": 105,
-      "mw": 49
+      "cl": 20,
+      "m": 111,
+      "mw": 52
     },
     {
       "n": "Rauora",
       "s": "a",
-      "r": 126,
-      "w": 60,
-      "k": 89,
-      "d": 71,
-      "a": 22,
-      "hs": 40,
+      "r": 133,
+      "w": 65,
+      "k": 95,
+      "d": 74,
+      "a": 24,
+      "hs": 44,
       "fb": 5,
       "fd": 3,
       "cw": 6,
-      "cl": 32,
-      "m": 67,
-      "mw": 33
+      "cl": 34,
+      "m": 72,
+      "mw": 36
     },
     {
       "n": "Deimos",
       "s": "a",
-      "r": 82,
-      "w": 38,
-      "k": 39,
-      "d": 64,
-      "a": 13,
-      "hs": 21,
-      "fb": 4,
-      "fd": 6,
-      "cw": 1,
-      "cl": 8,
-      "m": 55,
-      "mw": 17
-    },
-    {
-      "n": "Mute",
-      "s": "d",
-      "r": 79,
-      "w": 34,
-      "k": 32,
-      "d": 66,
-      "a": 20,
-      "hs": 20,
-      "fb": 5,
+      "r": 117,
+      "w": 58,
+      "k": 60,
+      "d": 84,
+      "a": 19,
+      "hs": 29,
+      "fb": 6,
       "fd": 8,
       "cw": 2,
-      "cl": 8,
-      "m": 49,
-      "mw": 16
+      "cl": 11,
+      "m": 78,
+      "mw": 32
     },
     {
       "n": "Doc",
       "s": "d",
-      "r": 57,
-      "w": 20,
-      "k": 32,
-      "d": 44,
-      "a": 18,
-      "hs": 20,
-      "fb": 4,
-      "fd": 3,
-      "cw": 0,
-      "cl": 12,
-      "m": 42,
-      "mw": 13
+      "r": 102,
+      "w": 50,
+      "k": 71,
+      "d": 65,
+      "a": 31,
+      "hs": 47,
+      "fb": 10,
+      "fd": 6,
+      "cw": 1,
+      "cl": 15,
+      "m": 66,
+      "mw": 28
+    },
+    {
+      "n": "Mute",
+      "s": "d",
+      "r": 93,
+      "w": 40,
+      "k": 38,
+      "d": 78,
+      "a": 25,
+      "hs": 22,
+      "fb": 6,
+      "fd": 8,
+      "cw": 2,
+      "cl": 10,
+      "m": 60,
+      "mw": 22
     },
     {
       "n": "Thermite",
       "s": "a",
-      "r": 41,
-      "w": 16,
-      "k": 26,
-      "d": 27,
-      "a": 7,
-      "hs": 13,
+      "r": 48,
+      "w": 20,
+      "k": 28,
+      "d": 31,
+      "a": 8,
+      "hs": 14,
       "fb": 3,
-      "fd": 0,
+      "fd": 1,
       "cw": 3,
       "cl": 4,
-      "m": 32,
-      "mw": 10
+      "m": 36,
+      "mw": 11
     },
     {
       "n": "Ying",
       "s": "a",
-      "r": 35,
-      "w": 12,
-      "k": 18,
-      "d": 27,
+      "r": 41,
+      "w": 13,
+      "k": 23,
+      "d": 31,
       "a": 6,
       "hs": 11,
       "fb": 0,
       "fd": 2,
       "cw": 0,
-      "cl": 8,
-      "m": 28,
-      "mw": 11
+      "cl": 9,
+      "m": 33,
+      "mw": 12
     },
     {
       "n": "Thatcher",
       "s": "a",
-      "r": 33,
-      "w": 17,
-      "k": 20,
-      "d": 13,
-      "a": 3,
-      "hs": 10,
+      "r": 40,
+      "w": 20,
+      "k": 25,
+      "d": 18,
+      "a": 4,
+      "hs": 12,
       "fb": 0,
       "fd": 2,
       "cw": 0,
-      "cl": 11,
-      "m": 26,
-      "mw": 15
+      "cl": 13,
+      "m": 32,
+      "mw": 17
+    },
+    {
+      "n": "Solis",
+      "s": "d",
+      "r": 37,
+      "w": 22,
+      "k": 23,
+      "d": 28,
+      "a": 7,
+      "hs": 18,
+      "fb": 5,
+      "fd": 7,
+      "cw": 2,
+      "cl": 3,
+      "m": 21,
+      "mw": 13
+    },
+    {
+      "n": "Osa",
+      "s": "a",
+      "r": 25,
+      "w": 18,
+      "k": 16,
+      "d": 11,
+      "a": 2,
+      "hs": 7,
+      "fb": 1,
+      "fd": 0,
+      "cw": 0,
+      "cl": 5,
+      "m": 14,
+      "mw": 10
     },
     {
       "n": "Clash",
       "s": "d",
-      "r": 24,
-      "w": 14,
+      "r": 25,
+      "w": 15,
       "k": 5,
       "d": 15,
       "a": 2,
@@ -267,23 +300,71 @@
       "fd": 2,
       "cw": 0,
       "cl": 1,
-      "m": 21,
-      "mw": 12
+      "m": 22,
+      "mw": 13
+    },
+    {
+      "n": "Tachanka",
+      "s": "d",
+      "r": 25,
+      "w": 14,
+      "k": 15,
+      "d": 17,
+      "a": 9,
+      "hs": 6,
+      "fb": 0,
+      "fd": 2,
+      "cw": 2,
+      "cl": 5,
+      "m": 19,
+      "mw": 14
     },
     {
       "n": "Nomad",
       "s": "a",
-      "r": 21,
-      "w": 10,
-      "k": 9,
-      "d": 12,
-      "a": 4,
+      "r": 23,
+      "w": 11,
+      "k": 10,
+      "d": 13,
+      "a": 5,
+      "hs": 4,
+      "fb": 1,
+      "fd": 1,
+      "cw": 0,
+      "cl": 2,
+      "m": 15,
+      "mw": 6
+    },
+    {
+      "n": "Dokkaebi",
+      "s": "a",
+      "r": 23,
+      "w": 7,
+      "k": 6,
+      "d": 17,
+      "a": 2,
       "hs": 3,
       "fb": 1,
       "fd": 1,
       "cw": 0,
       "cl": 2,
-      "m": 13,
+      "m": 17,
+      "mw": 4
+    },
+    {
+      "n": "Twitch",
+      "s": "a",
+      "r": 20,
+      "w": 11,
+      "k": 10,
+      "d": 8,
+      "a": 5,
+      "hs": 5,
+      "fb": 0,
+      "fd": 2,
+      "cw": 0,
+      "cl": 1,
+      "m": 16,
       "mw": 6
     },
     {
@@ -303,123 +384,91 @@
       "mw": 4
     },
     {
-      "n": "Dokkaebi",
-      "s": "a",
-      "r": 19,
-      "w": 6,
-      "k": 6,
-      "d": 14,
-      "a": 2,
-      "hs": 3,
-      "fb": 1,
-      "fd": 1,
-      "cw": 0,
-      "cl": 1,
-      "m": 13,
-      "mw": 2
-    },
-    {
       "n": "Lion",
       "s": "a",
-      "r": 17,
-      "w": 5,
-      "k": 9,
+      "r": 20,
+      "w": 7,
+      "k": 13,
       "d": 10,
       "a": 2,
-      "hs": 2,
-      "fb": 2,
+      "hs": 3,
+      "fb": 3,
       "fd": 0,
       "cw": 1,
-      "cl": 4,
-      "m": 12,
-      "mw": 2
-    },
-    {
-      "n": "Tachanka",
-      "s": "d",
-      "r": 17,
-      "w": 10,
-      "k": 9,
-      "d": 10,
-      "a": 5,
-      "hs": 3,
-      "fb": 0,
-      "fd": 2,
-      "cw": 2,
-      "cl": 1,
-      "m": 12,
-      "mw": 10
-    },
-    {
-      "n": "Twitch",
-      "s": "a",
-      "r": 15,
-      "w": 9,
-      "k": 10,
-      "d": 6,
-      "a": 4,
-      "hs": 5,
-      "fb": 0,
-      "fd": 2,
-      "cw": 0,
-      "cl": 1,
-      "m": 11,
+      "cl": 5,
+      "m": 14,
       "mw": 3
+    },
+    {
+      "n": "Kali",
+      "s": "a",
+      "r": 19,
+      "w": 11,
+      "k": 11,
+      "d": 9,
+      "a": 2,
+      "hs": 4,
+      "fb": 0,
+      "fd": 1,
+      "cw": 1,
+      "cl": 3,
+      "m": 11,
+      "mw": 5
     },
     {
       "n": "Kaid",
       "s": "d",
-      "r": 15,
-      "w": 7,
-      "k": 8,
-      "d": 10,
-      "a": 0,
+      "r": 18,
+      "w": 9,
+      "k": 9,
+      "d": 12,
+      "a": 2,
       "hs": 5,
-      "fb": 2,
-      "fd": 1,
-      "cw": 0,
-      "cl": 1,
-      "m": 14,
-      "mw": 2
-    },
-    {
-      "n": "Osa",
-      "s": "a",
-      "r": 13,
-      "w": 8,
-      "k": 7,
-      "d": 7,
-      "a": 1,
-      "hs": 4,
-      "fb": 1,
-      "fd": 0,
-      "cw": 0,
-      "cl": 4,
-      "m": 6,
-      "mw": 3
-    },
-    {
-      "n": "Rook",
-      "s": "d",
-      "r": 13,
-      "w": 6,
-      "k": 4,
-      "d": 9,
-      "a": 4,
-      "hs": 3,
       "fb": 2,
       "fd": 2,
       "cw": 0,
       "cl": 1,
-      "m": 8,
+      "m": 16,
       "mw": 4
+    },
+    {
+      "n": "Rook",
+      "s": "d",
+      "r": 14,
+      "w": 7,
+      "k": 5,
+      "d": 9,
+      "a": 4,
+      "hs": 4,
+      "fb": 2,
+      "fd": 2,
+      "cw": 0,
+      "cl": 1,
+      "m": 9,
+      "mw": 5
+    },
+    {
+      "n": "Ace",
+      "s": "a",
+      "r": 13,
+      "w": 5,
+      "k": 12,
+      "d": 10,
+      "a": 2,
+      "hs": 6,
+      "fb": 0,
+      "fd": 0,
+      "cw": 0,
+      "cl": 4,
+      "m": 9,
+      "mw": 6
     },
     {
       "n": "Bandit",
       "s": "d",
-      "r": 12,
-      "w": 6,
-      "k": 12,
+      "r": 13,
+      "w": 7,
+      "k": 13,
       "d": 7,
       "a": 4,
       "hs": 7,
@@ -427,88 +476,72 @@
       "fd": 1,
       "cw": 0,
       "cl": 1,
-      "m": 11,
+      "m": 12,
       "mw": 3
     },
     {
-      "n": "Ace",
-      "s": "a",
+      "n": "Melusi",
+      "s": "d",
       "r": 11,
-      "w": 3,
-      "k": 11,
-      "d": 8,
-      "a": 2,
-      "hs": 6,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 4,
-      "m": 7,
-      "mw": 4
-    },
-    {
-      "n": "Skopós",
-      "s": "d",
-      "r": 8,
-      "w": 3,
-      "k": 8,
-      "d": 6,
-      "a": 2,
-      "hs": 6,
-      "fb": 1,
-      "fd": 0,
-      "cw": 0,
-      "cl": 1,
-      "m": 7,
-      "mw": 1
-    },
-    {
-      "n": "Solis",
-      "s": "d",
-      "r": 8,
-      "w": 2,
-      "k": 3,
-      "d": 7,
+      "w": 4,
+      "k": 7,
+      "d": 9,
       "a": 1,
-      "hs": 2,
+      "hs": 5,
       "fb": 1,
-      "fd": 2,
+      "fd": 0,
       "cw": 0,
-      "cl": 1,
-      "m": 5,
-      "mw": 1
+      "cl": 2,
+      "m": 9,
+      "mw": 3
     },
     {
       "n": "Vigil",
       "s": "d",
-      "r": 8,
+      "r": 9,
       "w": 1,
       "k": 9,
-      "d": 8,
+      "d": 9,
       "a": 1,
       "hs": 7,
       "fb": 1,
       "fd": 0,
       "cw": 0,
       "cl": 5,
-      "m": 8,
+      "m": 9,
       "mw": 2
     },
     {
-      "n": "Melusi",
+      "n": "Fenrir",
       "s": "d",
-      "r": 8,
-      "w": 3,
-      "k": 3,
+      "r": 9,
+      "w": 5,
+      "k": 2,
       "d": 7,
-      "a": 1,
+      "a": 3,
       "hs": 2,
       "fb": 0,
-      "fd": 0,
+      "fd": 1,
+      "cw": 1,
+      "cl": 0,
+      "m": 8,
+      "mw": 4
+    },
+    {
+      "n": "Solid Snake",
+      "s": "a",
+      "r": 8,
+      "w": 4,
+      "k": 2,
+      "d": 6,
+      "a": 1,
+      "hs": 1,
+      "fb": 0,
+      "fd": 1,
       "cw": 0,
       "cl": 1,
-      "m": 7,
-      "mw": 3
+      "m": 5,
+      "mw": 2
     },
     {
       "n": "Blackbeard",
@@ -525,6 +558,38 @@
       "cl": 2,
       "m": 7,
       "mw": 3
+    },
+    {
+      "n": "Thorn",
+      "s": "d",
+      "r": 8,
+      "w": 2,
+      "k": 6,
+      "d": 6,
+      "a": 3,
+      "hs": 4,
+      "fb": 1,
+      "fd": 0,
+      "cw": 0,
+      "cl": 1,
+      "m": 7,
+      "mw": 3
+    },
+    {
+      "n": "Skopós",
+      "s": "d",
+      "r": 8,
+      "w": 3,
+      "k": 8,
+      "d": 6,
+      "a": 2,
+      "hs": 6,
+      "fb": 1,
+      "fd": 0,
+      "cw": 0,
+      "cl": 1,
+      "m": 7,
+      "mw": 1
     },
     {
       "n": "Tubarão",
@@ -559,19 +624,19 @@
       "mw": 3
     },
     {
-      "n": "Thorn",
+      "n": "Azami",
       "s": "d",
-      "r": 7,
-      "w": 2,
-      "k": 6,
-      "d": 5,
-      "a": 3,
-      "hs": 4,
-      "fb": 1,
+      "r": 6,
+      "w": 4,
+      "k": 1,
+      "d": 4,
+      "a": 1,
+      "hs": 0,
+      "fb": 0,
       "fd": 0,
       "cw": 0,
-      "cl": 1,
-      "m": 6,
+      "cl": 0,
+      "m": 5,
       "mw": 3
     },
     {
@@ -591,36 +656,20 @@
       "mw": 1
     },
     {
-      "n": "Solid Snake",
+      "n": "Brava",
       "s": "a",
       "r": 6,
-      "w": 4,
-      "k": 1,
-      "d": 4,
+      "w": 3,
+      "k": 4,
+      "d": 2,
       "a": 1,
-      "hs": 1,
+      "hs": 2,
       "fb": 0,
       "fd": 0,
       "cw": 0,
-      "cl": 0,
-      "m": 3,
+      "cl": 1,
+      "m": 6,
       "mw": 2
-    },
-    {
-      "n": "Azami",
-      "s": "d",
-      "r": 5,
-      "w": 4,
-      "k": 1,
-      "d": 3,
-      "a": 1,
-      "hs": 0,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 4,
-      "mw": 3
     },
     {
       "n": "Lesion",
@@ -639,22 +688,6 @@
       "mw": 3
     },
     {
-      "n": "Pulse",
-      "s": "d",
-      "r": 4,
-      "w": 1,
-      "k": 0,
-      "d": 4,
-      "a": 1,
-      "hs": 0,
-      "fb": 0,
-      "fd": 1,
-      "cw": 0,
-      "cl": 1,
-      "m": 4,
-      "mw": 1
-    },
-    {
       "n": "Echo",
       "s": "d",
       "r": 4,
@@ -669,6 +702,22 @@
       "cl": 1,
       "m": 2,
       "mw": 1
+    },
+    {
+      "n": "Caveira",
+      "s": "d",
+      "r": 4,
+      "w": 1,
+      "k": 3,
+      "d": 4,
+      "a": 1,
+      "hs": 1,
+      "fb": 1,
+      "fd": 1,
+      "cw": 0,
+      "cl": 1,
+      "m": 4,
+      "mw": 2
     },
     {
       "n": "Maestro",
@@ -687,34 +736,50 @@
       "mw": 1
     },
     {
-      "n": "Kapkan",
+      "n": "Finka",
+      "s": "a",
+      "r": 4,
+      "w": 1,
+      "k": 1,
+      "d": 4,
+      "a": 1,
+      "hs": 0,
+      "fb": 0,
+      "fd": 1,
+      "cw": 0,
+      "cl": 0,
+      "m": 3,
+      "mw": 2
+    },
+    {
+      "n": "Pulse",
+      "s": "d",
+      "r": 4,
+      "w": 1,
+      "k": 0,
+      "d": 4,
+      "a": 1,
+      "hs": 0,
+      "fb": 0,
+      "fd": 1,
+      "cw": 0,
+      "cl": 1,
+      "m": 4,
+      "mw": 1
+    },
+    {
+      "n": "Noor",
       "s": "d",
       "r": 3,
       "w": 1,
-      "k": 2,
-      "d": 2,
-      "a": 1,
-      "hs": 1,
+      "k": 0,
+      "d": 3,
+      "a": 0,
+      "hs": 0,
       "fb": 0,
       "fd": 0,
       "cw": 0,
       "cl": 0,
-      "m": 3,
-      "mw": 1
-    },
-    {
-      "n": "Kali",
-      "s": "a",
-      "r": 3,
-      "w": 1,
-      "k": 4,
-      "d": 1,
-      "a": 0,
-      "hs": 2,
-      "fb": 0,
-      "fd": 0,
-      "cw": 1,
-      "cl": 2,
       "m": 3,
       "mw": 1
     },
@@ -735,14 +800,14 @@
       "mw": 1
     },
     {
-      "n": "Noor",
+      "n": "Kapkan",
       "s": "d",
       "r": 3,
       "w": 1,
-      "k": 0,
-      "d": 3,
-      "a": 0,
-      "hs": 0,
+      "k": 2,
+      "d": 2,
+      "a": 1,
+      "hs": 1,
       "fb": 0,
       "fd": 0,
       "cw": 0,
@@ -767,54 +832,6 @@
       "mw": 2
     },
     {
-      "n": "Brava",
-      "s": "a",
-      "r": 3,
-      "w": 2,
-      "k": 3,
-      "d": 0,
-      "a": 0,
-      "hs": 1,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 3,
-      "mw": 2
-    },
-    {
-      "n": "Caveira",
-      "s": "d",
-      "r": 3,
-      "w": 1,
-      "k": 3,
-      "d": 3,
-      "a": 1,
-      "hs": 1,
-      "fb": 1,
-      "fd": 0,
-      "cw": 0,
-      "cl": 1,
-      "m": 3,
-      "mw": 2
-    },
-    {
-      "n": "Finka",
-      "s": "a",
-      "r": 3,
-      "w": 0,
-      "k": 1,
-      "d": 3,
-      "a": 1,
-      "hs": 0,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 2,
-      "mw": 1
-    },
-    {
       "n": "Jäger",
       "s": "d",
       "r": 2,
@@ -829,22 +846,6 @@
       "cl": 1,
       "m": 2,
       "mw": 1
-    },
-    {
-      "n": "Zofia",
-      "s": "a",
-      "r": 2,
-      "w": 1,
-      "k": 4,
-      "d": 1,
-      "a": 2,
-      "hs": 3,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 2,
-      "mw": 2
     },
     {
       "n": "Montagne",
@@ -863,6 +864,54 @@
       "mw": 1
     },
     {
+      "n": "Hibana",
+      "s": "a",
+      "r": 2,
+      "w": 2,
+      "k": 3,
+      "d": 0,
+      "a": 0,
+      "hs": 2,
+      "fb": 1,
+      "fd": 0,
+      "cw": 0,
+      "cl": 0,
+      "m": 2,
+      "mw": 2
+    },
+    {
+      "n": "Zofia",
+      "s": "a",
+      "r": 2,
+      "w": 1,
+      "k": 4,
+      "d": 1,
+      "a": 2,
+      "hs": 3,
+      "fb": 0,
+      "fd": 0,
+      "cw": 0,
+      "cl": 0,
+      "m": 2,
+      "mw": 2
+    },
+    {
+      "n": "Sentry",
+      "s": "d",
+      "r": 1,
+      "w": 0,
+      "k": 2,
+      "d": 1,
+      "a": 0,
+      "hs": 0,
+      "fb": 1,
+      "fd": 0,
+      "cw": 0,
+      "cl": 0,
+      "m": 1,
+      "mw": 0
+    },
+    {
       "n": "Flores",
       "s": "a",
       "r": 1,
@@ -879,15 +928,15 @@
       "mw": 0
     },
     {
-      "n": "Valkyrie",
+      "n": "Aruni",
       "s": "d",
       "r": 1,
-      "w": 1,
-      "k": 2,
-      "d": 0,
-      "a": 1,
-      "hs": 1,
-      "fb": 1,
+      "w": 0,
+      "k": 0,
+      "d": 1,
+      "a": 0,
+      "hs": 0,
+      "fb": 0,
       "fd": 0,
       "cw": 0,
       "cl": 0,
@@ -909,70 +958,6 @@
       "cl": 0,
       "m": 1,
       "mw": 0
-    },
-    {
-      "n": "Fenrir",
-      "s": "d",
-      "r": 1,
-      "w": 1,
-      "k": 1,
-      "d": 1,
-      "a": 1,
-      "hs": 1,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 1,
-      "mw": 0
-    },
-    {
-      "n": "Mira",
-      "s": "d",
-      "r": 1,
-      "w": 1,
-      "k": 1,
-      "d": 0,
-      "a": 0,
-      "hs": 0,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 1,
-      "mw": 1
-    },
-    {
-      "n": "Aruni",
-      "s": "d",
-      "r": 1,
-      "w": 0,
-      "k": 0,
-      "d": 1,
-      "a": 0,
-      "hs": 0,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 1,
-      "mw": 0
-    },
-    {
-      "n": "Hibana",
-      "s": "a",
-      "r": 1,
-      "w": 1,
-      "k": 0,
-      "d": 0,
-      "a": 0,
-      "hs": 0,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 1,
-      "mw": 1
     },
     {
       "n": "Amaru",
@@ -1023,6 +1008,22 @@
       "mw": 0
     },
     {
+      "n": "Valkyrie",
+      "s": "d",
+      "r": 1,
+      "w": 1,
+      "k": 2,
+      "d": 0,
+      "a": 1,
+      "hs": 1,
+      "fb": 1,
+      "fd": 0,
+      "cw": 0,
+      "cl": 0,
+      "m": 1,
+      "mw": 0
+    },
+    {
       "n": "Iana",
       "s": "a",
       "r": 1,
@@ -1039,43 +1040,42 @@
       "mw": 1
     },
     {
-      "n": "Sentry",
+      "n": "Mira",
       "s": "d",
       "r": 1,
-      "w": 0,
-      "k": 2,
-      "d": 1,
+      "w": 1,
+      "k": 1,
+      "d": 0,
       "a": 0,
       "hs": 0,
-      "fb": 1,
+      "fb": 0,
       "fd": 0,
       "cw": 0,
       "cl": 0,
       "m": 1,
-      "mw": 0
+      "mw": 1
     }
   ],
   "maps": [
     {
       "name": "Calypso Casino",
-      "matches": 8,
-      "seasonWR": 87.5,
-      "kd": 0.76,
-      "atkWR": 50.0,
-      "defWR": 67.9,
+      "matches": 12,
+      "seasonWR": 83.3,
+      "kd": 0.78,
+      "atkWR": 51.4,
+      "defWR": 70.0,
       "def": [
         {
           "name": "Mute",
-          "wr": 54,
-          "rounds": 13,
-          "kd": 0.6
+          "wr": 53,
+          "rounds": 17,
+          "kd": 0.54
         },
         {
-          "name": "Clash",
-          "wr": 71,
-          "rounds": 7,
-          "kd": 0.25,
-          "small": true
+          "name": "Doc",
+          "wr": 88,
+          "rounds": 8,
+          "kd": 3.0
         },
         {
           "name": "Wamai",
@@ -1083,29 +1083,20 @@
           "rounds": 2,
           "kd": 2.0,
           "small": true
-        },
-        {
-          "name": "Doc",
-          "wr": 100,
-          "rounds": 1,
-          "kd": 0.0,
-          "small": true
         }
       ],
       "atk": [
         {
-          "name": "Thatcher",
-          "wr": 71,
-          "rounds": 7,
-          "kd": 1.33,
-          "small": true
+          "name": "Deimos",
+          "wr": 36,
+          "rounds": 11,
+          "kd": 0.4
         },
         {
-          "name": "Deimos",
-          "wr": 33,
-          "rounds": 6,
-          "kd": 0.33,
-          "small": true
+          "name": "Thatcher",
+          "wr": 73,
+          "rounds": 11,
+          "kd": 1.2
         },
         {
           "name": "Rauora",
@@ -1121,8 +1112,7 @@
           "kd": 0.33,
           "small": true
         }
-      ],
-      "avoid": "Deimos no ataque (33% em 6 rounds)."
+      ]
     },
     {
       "name": "Theme Park",
@@ -1171,67 +1161,127 @@
       ]
     },
     {
-      "name": "Chalet",
-      "matches": 12,
-      "seasonWR": 50.0,
-      "kd": 0.96,
-      "atkWR": 50.0,
-      "defWR": 51.6,
+      "name": "Outback",
+      "matches": 8,
+      "seasonWR": 62.5,
+      "kd": 0.75,
+      "atkWR": 56.5,
+      "defWR": 52.0,
       "def": [
         {
-          "name": "Wamai",
-          "wr": 58,
-          "rounds": 12,
-          "kd": 0.7
-        },
-        {
           "name": "Mute",
-          "wr": 60,
-          "rounds": 5,
-          "kd": 0.33,
+          "wr": 57,
+          "rounds": 7,
+          "kd": 0.43,
           "small": true
         },
         {
           "name": "Doc",
-          "wr": 40,
-          "rounds": 5,
-          "kd": 0.5,
+          "wr": 50,
+          "rounds": 6,
+          "kd": 0.75,
           "small": true
         },
         {
-          "name": "Clash",
+          "name": "Wamai",
+          "wr": 80,
+          "rounds": 5,
+          "kd": 0.67,
+          "small": true
+        },
+        {
+          "name": "Solis",
           "wr": 0,
-          "rounds": 1,
-          "kd": 1.0,
+          "rounds": 2,
+          "kd": 0.0,
           "small": true
         }
       ],
       "atk": [
         {
           "name": "Rauora",
-          "wr": 50,
-          "rounds": 8,
-          "kd": 2.67
-        },
-        {
-          "name": "Nomad",
-          "wr": 60,
-          "rounds": 5,
-          "kd": 3.0,
-          "small": true
+          "wr": 56,
+          "rounds": 9,
+          "kd": 1.75
         },
         {
           "name": "Deimos",
-          "wr": 67,
-          "rounds": 3,
-          "kd": 0.5,
+          "wr": 60,
+          "rounds": 5,
+          "kd": 0.67,
           "small": true
         },
         {
           "name": "Thermite",
           "wr": 100,
           "rounds": 2,
+          "kd": 1.0,
+          "small": true
+        },
+        {
+          "name": "Thatcher",
+          "wr": 0,
+          "rounds": 1,
+          "kd": 0.0,
+          "small": true
+        }
+      ]
+    },
+    {
+      "name": "Kanal",
+      "matches": 12,
+      "seasonWR": 58.3,
+      "kd": 0.86,
+      "atkWR": 54.3,
+      "defWR": 50.0,
+      "def": [
+        {
+          "name": "Doc",
+          "wr": 56,
+          "rounds": 9,
+          "kd": 2.25
+        },
+        {
+          "name": "Wamai",
+          "wr": 67,
+          "rounds": 6,
+          "kd": 0.0,
+          "small": true
+        },
+        {
+          "name": "Solis",
+          "wr": 50,
+          "rounds": 6,
+          "kd": 0.6,
+          "small": true
+        },
+        {
+          "name": "Mute",
+          "wr": 40,
+          "rounds": 5,
           "kd": 0.5,
+          "small": true
+        }
+      ],
+      "atk": [
+        {
+          "name": "Deimos",
+          "wr": 54,
+          "rounds": 13,
+          "kd": 1.0
+        },
+        {
+          "name": "Thatcher",
+          "wr": 40,
+          "rounds": 5,
+          "kd": 4.0,
+          "small": true
+        },
+        {
+          "name": "Thermite",
+          "wr": 50,
+          "rounds": 4,
+          "kd": 0.0,
           "small": true
         }
       ]
@@ -1255,13 +1305,6 @@
           "wr": 33,
           "rounds": 3,
           "kd": 1.0,
-          "small": true
-        },
-        {
-          "name": "Clash",
-          "wr": 100,
-          "rounds": 3,
-          "kd": 0.0,
           "small": true
         },
         {
@@ -1289,65 +1332,195 @@
       ]
     },
     {
-      "name": "Outback",
-      "matches": 4,
-      "seasonWR": 50.0,
-      "kd": 0.75,
-      "atkWR": 50.0,
-      "defWR": 50.0,
+      "name": "Border",
+      "matches": 19,
+      "seasonWR": 47.4,
+      "kd": 0.88,
+      "atkWR": 57.4,
+      "defWR": 43.3,
       "def": [
         {
-          "name": "Mute",
-          "wr": 67,
-          "rounds": 3,
-          "kd": 0.0,
-          "small": true
+          "name": "Solis",
+          "wr": 53,
+          "rounds": 15,
+          "kd": 0.91
         },
         {
           "name": "Wamai",
-          "wr": 100,
-          "rounds": 2,
+          "wr": 30,
+          "rounds": 10,
+          "kd": 0.67
+        },
+        {
+          "name": "Doc",
+          "wr": 38,
+          "rounds": 8,
+          "kd": 1.0
+        },
+        {
+          "name": "Mute",
+          "wr": 50,
+          "rounds": 4,
+          "kd": 0.75,
+          "small": true
+        }
+      ],
+      "atk": [
+        {
+          "name": "Osa",
+          "wr": 71,
+          "rounds": 24,
+          "kd": 1.36
+        },
+        {
+          "name": "Deimos",
+          "wr": 73,
+          "rounds": 11,
+          "kd": 0.57
+        },
+        {
+          "name": "Rauora",
+          "wr": 40,
+          "rounds": 5,
           "kd": 1.0,
           "small": true
         },
         {
+          "name": "Thermite",
+          "wr": 20,
+          "rounds": 5,
+          "kd": 0.25,
+          "small": true
+        }
+      ],
+      "avoid": "Wamai na defesa (30% em 10 rounds)."
+    },
+    {
+      "name": "Oregon",
+      "matches": 13,
+      "seasonWR": 46.2,
+      "kd": 0.76,
+      "atkWR": 50.0,
+      "defWR": 50.0,
+      "def": [
+        {
           "name": "Doc",
+          "wr": 57,
+          "rounds": 14,
+          "kd": 2.0
+        },
+        {
+          "name": "Wamai",
+          "wr": 30,
+          "rounds": 10,
+          "kd": 0.22
+        },
+        {
+          "name": "Mute",
+          "wr": 43,
+          "rounds": 7,
+          "kd": 0.57,
+          "small": true
+        },
+        {
+          "name": "Solis",
+          "wr": 80,
+          "rounds": 5,
+          "kd": 0.5,
+          "small": true
+        }
+      ],
+      "atk": [
+        {
+          "name": "Deimos",
+          "wr": 17,
+          "rounds": 6,
+          "kd": 0.17,
+          "small": true
+        },
+        {
+          "name": "Rauora",
+          "wr": 33,
+          "rounds": 3,
+          "kd": 0.67,
+          "small": true
+        },
+        {
+          "name": "Thermite",
           "wr": 0,
           "rounds": 2,
           "kd": 0.0,
           "small": true
         }
       ],
-      "atk": [
+      "avoid": "Wamai na defesa (30% em 10 rounds)."
+    },
+    {
+      "name": "Nighthaven Labs",
+      "matches": 11,
+      "seasonWR": 45.5,
+      "kd": 0.62,
+      "atkWR": 44.8,
+      "defWR": 55.9,
+      "def": [
         {
-          "name": "Rauora",
-          "wr": 25,
-          "rounds": 4,
-          "kd": 2.0,
+          "name": "Doc",
+          "wr": 73,
+          "rounds": 11,
+          "kd": 1.25
+        },
+        {
+          "name": "Wamai",
+          "wr": 67,
+          "rounds": 6,
+          "kd": 0.4,
           "small": true
         },
         {
-          "name": "Thermite",
+          "name": "Mute",
+          "wr": 33,
+          "rounds": 6,
+          "kd": 0.17,
+          "small": true
+        },
+        {
+          "name": "Solis",
           "wr": 100,
-          "rounds": 2,
+          "rounds": 1,
+          "kd": 2.0,
+          "small": true
+        }
+      ],
+      "atk": [
+        {
+          "name": "Deimos",
+          "wr": 50,
+          "rounds": 8,
+          "kd": 0.4
+        },
+        {
+          "name": "Rauora",
+          "wr": 57,
+          "rounds": 7,
           "kd": 1.0,
           "small": true
         },
         {
-          "name": "Deimos",
-          "wr": 0,
-          "rounds": 1,
-          "kd": 0.0,
+          "name": "Thermite",
+          "wr": 40,
+          "rounds": 5,
+          "kd": 0.75,
           "small": true
         },
         {
-          "name": "Thatcher",
-          "wr": 0,
-          "rounds": 1,
-          "kd": 0.0,
+          "name": "Ying",
+          "wr": 67,
+          "rounds": 3,
+          "kd": 3.0,
           "small": true
         }
-      ]
+      ],
+      "avoid": "Mute na defesa (33% em 6 rounds)."
     },
     {
       "name": "Clubhouse",
@@ -1373,13 +1546,6 @@
         {
           "name": "Doc",
           "wr": 100,
-          "rounds": 1,
-          "kd": 0.0,
-          "small": true
-        },
-        {
-          "name": "Clash",
-          "wr": 0,
           "rounds": 1,
           "kd": 0.0,
           "small": true
@@ -1417,208 +1583,12 @@
       "avoid": "Mute na defesa (33% em 6 rounds)."
     },
     {
-      "name": "Nighthaven Labs",
-      "matches": 7,
-      "seasonWR": 42.9,
-      "kd": 0.46,
-      "atkWR": 45.5,
-      "defWR": 50.0,
-      "def": [
-        {
-          "name": "Wamai",
-          "wr": 67,
-          "rounds": 6,
-          "kd": 0.4,
-          "small": true
-        },
-        {
-          "name": "Mute",
-          "wr": 40,
-          "rounds": 5,
-          "kd": 0.2,
-          "small": true
-        },
-        {
-          "name": "Doc",
-          "wr": 75,
-          "rounds": 4,
-          "kd": 0.75,
-          "small": true
-        },
-        {
-          "name": "Clash",
-          "wr": 33,
-          "rounds": 3,
-          "kd": 0.0,
-          "small": true
-        }
-      ],
-      "atk": [
-        {
-          "name": "Rauora",
-          "wr": 57,
-          "rounds": 7,
-          "kd": 1.0,
-          "small": true
-        },
-        {
-          "name": "Deimos",
-          "wr": 50,
-          "rounds": 4,
-          "kd": 0.33,
-          "small": true
-        },
-        {
-          "name": "Thermite",
-          "wr": 50,
-          "rounds": 4,
-          "kd": 1.0,
-          "small": true
-        },
-        {
-          "name": "Ying",
-          "wr": 100,
-          "rounds": 1,
-          "kd": 0.0,
-          "small": true
-        }
-      ]
-    },
-    {
-      "name": "Kanal",
-      "matches": 7,
-      "seasonWR": 42.9,
-      "kd": 0.75,
-      "atkWR": 47.6,
-      "defWR": 50.0,
-      "def": [
-        {
-          "name": "Wamai",
-          "wr": 67,
-          "rounds": 6,
-          "kd": 0.0,
-          "small": true
-        },
-        {
-          "name": "Doc",
-          "wr": 25,
-          "rounds": 4,
-          "kd": 1.33,
-          "small": true
-        },
-        {
-          "name": "Mute",
-          "wr": 33,
-          "rounds": 3,
-          "kd": 0.0,
-          "small": true
-        }
-      ],
-      "atk": [
-        {
-          "name": "Deimos",
-          "wr": 40,
-          "rounds": 5,
-          "kd": 0.25,
-          "small": true
-        },
-        {
-          "name": "Thatcher",
-          "wr": 50,
-          "rounds": 4,
-          "kd": 4.0,
-          "small": true
-        },
-        {
-          "name": "Thermite",
-          "wr": 0,
-          "rounds": 1,
-          "kd": 0.0,
-          "small": true
-        },
-        {
-          "name": "Nomad",
-          "wr": 0,
-          "rounds": 1,
-          "kd": 0.0,
-          "small": true
-        }
-      ]
-    },
-    {
-      "name": "Consulate",
-      "matches": 10,
-      "seasonWR": 40.0,
-      "kd": 0.92,
-      "atkWR": 48.4,
-      "defWR": 48.3,
-      "def": [
-        {
-          "name": "Wamai",
-          "wr": 60,
-          "rounds": 10,
-          "kd": 1.0
-        },
-        {
-          "name": "Mute",
-          "wr": 20,
-          "rounds": 5,
-          "kd": 0.5,
-          "small": true
-        },
-        {
-          "name": "Doc",
-          "wr": 0,
-          "rounds": 1,
-          "kd": 1.0,
-          "small": true
-        },
-        {
-          "name": "Clash",
-          "wr": 100,
-          "rounds": 1,
-          "kd": 0.0,
-          "small": true
-        }
-      ],
-      "atk": [
-        {
-          "name": "Rauora",
-          "wr": 57,
-          "rounds": 7,
-          "kd": 1.0,
-          "small": true
-        },
-        {
-          "name": "Deimos",
-          "wr": 50,
-          "rounds": 6,
-          "kd": 0.4,
-          "small": true
-        },
-        {
-          "name": "Thermite",
-          "wr": 25,
-          "rounds": 4,
-          "kd": 0.67,
-          "small": true
-        },
-        {
-          "name": "Ying",
-          "wr": 50,
-          "rounds": 2,
-          "kd": 1.0,
-          "small": true
-        }
-      ]
-    },
-    {
       "name": "Fortress",
-      "matches": 13,
-      "seasonWR": 38.5,
-      "kd": 0.78,
-      "atkWR": 45.5,
-      "defWR": 47.6,
+      "matches": 14,
+      "seasonWR": 42.9,
+      "kd": 0.74,
+      "atkWR": 46.8,
+      "defWR": 48.9,
       "def": [
         {
           "name": "Wamai",
@@ -1635,38 +1605,24 @@
         },
         {
           "name": "Doc",
-          "wr": 0,
-          "rounds": 3,
-          "kd": 0.33,
-          "small": true
-        },
-        {
-          "name": "Clash",
-          "wr": 100,
-          "rounds": 1,
-          "kd": 0.0,
+          "wr": 20,
+          "rounds": 5,
+          "kd": 0.25,
           "small": true
         }
       ],
       "atk": [
         {
           "name": "Deimos",
-          "wr": 65,
-          "rounds": 17,
+          "wr": 68,
+          "rounds": 19,
           "kd": 1.09
         },
         {
           "name": "Ying",
-          "wr": 40,
-          "rounds": 5,
-          "kd": 1.5,
-          "small": true
-        },
-        {
-          "name": "Nomad",
-          "wr": 40,
-          "rounds": 5,
-          "kd": 0.33,
+          "wr": 33,
+          "rounds": 6,
+          "kd": 1.0,
           "small": true
         },
         {
@@ -1675,78 +1631,91 @@
           "rounds": 4,
           "kd": 0.33,
           "small": true
+        },
+        {
+          "name": "Thatcher",
+          "wr": 33,
+          "rounds": 3,
+          "kd": 1.5,
+          "small": true
         }
       ],
       "avoid": "Mute na defesa (33% em 6 rounds)."
     },
     {
-      "name": "Lair",
-      "matches": 8,
-      "seasonWR": 37.5,
-      "kd": 0.91,
-      "atkWR": 40.0,
-      "defWR": 43.5,
+      "name": "Chalet",
+      "matches": 15,
+      "seasonWR": 40.0,
+      "kd": 0.89,
+      "atkWR": 47.8,
+      "defWR": 47.5,
       "def": [
         {
           "name": "Wamai",
-          "wr": 50,
-          "rounds": 6,
-          "kd": 1.6,
+          "wr": 58,
+          "rounds": 12,
+          "kd": 0.7
+        },
+        {
+          "name": "Doc",
+          "wr": 29,
+          "rounds": 7,
+          "kd": 0.5,
           "small": true
         },
         {
           "name": "Mute",
-          "wr": 75,
-          "rounds": 4,
-          "kd": 1.33,
+          "wr": 60,
+          "rounds": 5,
+          "kd": 0.33,
           "small": true
         },
         {
-          "name": "Doc",
-          "wr": 0,
-          "rounds": 3,
-          "kd": 0.33,
+          "name": "Solis",
+          "wr": 60,
+          "rounds": 5,
+          "kd": 1.33,
           "small": true
         }
       ],
       "atk": [
         {
+          "name": "Rauora",
+          "wr": 56,
+          "rounds": 9,
+          "kd": 3.0
+        },
+        {
           "name": "Deimos",
-          "wr": 67,
-          "rounds": 6,
-          "kd": 0.6,
-          "small": true
-        },
-        {
-          "name": "Thatcher",
-          "wr": 50,
-          "rounds": 6,
-          "kd": 0.67,
-          "small": true
-        },
-        {
-          "name": "Ying",
-          "wr": 0,
+          "wr": 60,
           "rounds": 5,
-          "kd": 0.8,
+          "kd": 1.0,
           "small": true
         },
         {
           "name": "Thermite",
-          "wr": 33,
-          "rounds": 3,
+          "wr": 100,
+          "rounds": 2,
+          "kd": 0.5,
+          "small": true
+        },
+        {
+          "name": "Thatcher",
+          "wr": 100,
+          "rounds": 2,
           "kd": 3.0,
           "small": true
         }
-      ]
+      ],
+      "avoid": "Doc na defesa (29% em 7 rounds)."
     },
     {
       "name": "Kafe Dostoyevsky",
-      "matches": 9,
-      "seasonWR": 33.3,
-      "kd": 0.86,
-      "atkWR": 47.6,
-      "defWR": 26.9,
+      "matches": 10,
+      "seasonWR": 40.0,
+      "kd": 0.89,
+      "atkWR": 50.0,
+      "defWR": 34.5,
       "def": [
         {
           "name": "Wamai",
@@ -1757,8 +1726,8 @@
         },
         {
           "name": "Doc",
-          "wr": 20,
-          "rounds": 5,
+          "wr": 33,
+          "rounds": 6,
           "kd": 1.0,
           "small": true
         },
@@ -1770,10 +1739,10 @@
           "small": true
         },
         {
-          "name": "Clash",
-          "wr": 0,
+          "name": "Solis",
+          "wr": 100,
           "rounds": 1,
-          "kd": 0.0,
+          "kd": 1.0,
           "small": true
         }
       ],
@@ -1809,12 +1778,72 @@
       "avoid": "Wamai na defesa (33% em 6 rounds)."
     },
     {
+      "name": "Consulate",
+      "matches": 10,
+      "seasonWR": 40.0,
+      "kd": 0.92,
+      "atkWR": 48.4,
+      "defWR": 48.3,
+      "def": [
+        {
+          "name": "Wamai",
+          "wr": 60,
+          "rounds": 10,
+          "kd": 1.0
+        },
+        {
+          "name": "Mute",
+          "wr": 20,
+          "rounds": 5,
+          "kd": 0.5,
+          "small": true
+        },
+        {
+          "name": "Doc",
+          "wr": 0,
+          "rounds": 1,
+          "kd": 1.0,
+          "small": true
+        }
+      ],
+      "atk": [
+        {
+          "name": "Rauora",
+          "wr": 57,
+          "rounds": 7,
+          "kd": 1.0,
+          "small": true
+        },
+        {
+          "name": "Deimos",
+          "wr": 50,
+          "rounds": 6,
+          "kd": 0.4,
+          "small": true
+        },
+        {
+          "name": "Thermite",
+          "wr": 25,
+          "rounds": 4,
+          "kd": 0.67,
+          "small": true
+        },
+        {
+          "name": "Ying",
+          "wr": 50,
+          "rounds": 2,
+          "kd": 1.0,
+          "small": true
+        }
+      ]
+    },
+    {
       "name": "Villa",
-      "matches": 21,
-      "seasonWR": 28.6,
+      "matches": 22,
+      "seasonWR": 31.8,
       "kd": 1.0,
       "atkWR": 36.4,
-      "defWR": 48.3,
+      "defWR": 50.0,
       "def": [
         {
           "name": "Wamai",
@@ -1836,10 +1865,10 @@
           "small": true
         },
         {
-          "name": "Clash",
-          "wr": 25,
-          "rounds": 4,
-          "kd": 0.75,
+          "name": "Solis",
+          "wr": 100,
+          "rounds": 1,
+          "kd": 1.0,
           "small": true
         }
       ],
@@ -1863,14 +1892,68 @@
           "kd": 0.57
         },
         {
-          "name": "Nomad",
-          "wr": 43,
-          "rounds": 7,
+          "name": "Thatcher",
+          "wr": 0,
+          "rounds": 3,
           "kd": 0.5,
           "small": true
         }
       ],
       "avoid": "Deimos no ataque (18% em 11 rounds)."
+    },
+    {
+      "name": "Bank",
+      "matches": 10,
+      "seasonWR": 30.0,
+      "kd": 1.0,
+      "atkWR": 34.8,
+      "defWR": 37.0,
+      "def": [
+        {
+          "name": "Wamai",
+          "wr": 11,
+          "rounds": 9,
+          "kd": 0.75
+        },
+        {
+          "name": "Doc",
+          "wr": 33,
+          "rounds": 6,
+          "kd": 0.25,
+          "small": true
+        },
+        {
+          "name": "Solis",
+          "wr": 100,
+          "rounds": 1,
+          "kd": 0.0,
+          "small": true
+        }
+      ],
+      "atk": [
+        {
+          "name": "Ying",
+          "wr": 33,
+          "rounds": 3,
+          "kd": 0.5,
+          "small": true
+        },
+        {
+          "name": "Rauora",
+          "wr": 50,
+          "rounds": 2,
+          "kd": 1.0,
+          "small": true
+        },
+        {
+          "name": "Deimos",
+          "wr": 0,
+          "rounds": 1,
+          "kd": 1.0,
+          "small": true
+        }
+      ],
+      "avoid": "Wamai na defesa (11% em 9 rounds)."
     },
     {
       "name": "Coastline",
@@ -1898,13 +1981,6 @@
           "wr": 17,
           "rounds": 6,
           "kd": 0.4,
-          "small": true
-        },
-        {
-          "name": "Clash",
-          "wr": 100,
-          "rounds": 2,
-          "kd": 0.0,
           "small": true
         }
       ],
@@ -1939,368 +2015,257 @@
       "avoid": "Mute na defesa (17% em 6 rounds)."
     },
     {
-      "name": "Oregon",
-      "matches": 7,
-      "seasonWR": 28.6,
-      "kd": 0.52,
-      "atkWR": 47.1,
-      "defWR": 33.3,
+      "name": "Lair",
+      "matches": 11,
+      "seasonWR": 27.3,
+      "kd": 1.04,
+      "atkWR": 36.1,
+      "defWR": 41.9,
       "def": [
         {
           "name": "Wamai",
-          "wr": 29,
+          "wr": 57,
           "rounds": 7,
-          "kd": 0.33,
-          "small": true
-        },
-        {
-          "name": "Mute",
-          "wr": 33,
-          "rounds": 6,
-          "kd": 0.67,
+          "kd": 1.8,
           "small": true
         },
         {
           "name": "Doc",
-          "wr": 25,
-          "rounds": 4,
-          "kd": 0.67,
+          "wr": 17,
+          "rounds": 6,
+          "kd": 0.6,
+          "small": true
+        },
+        {
+          "name": "Mute",
+          "wr": 50,
+          "rounds": 6,
+          "kd": 0.8,
           "small": true
         }
       ],
       "atk": [
         {
-          "name": "Rauora",
-          "wr": 33,
-          "rounds": 3,
-          "kd": 0.67,
-          "small": true
-        },
-        {
           "name": "Deimos",
-          "wr": 33,
-          "rounds": 3,
-          "kd": 0.0,
-          "small": true
+          "wr": 62,
+          "rounds": 8,
+          "kd": 1.4
         },
         {
-          "name": "Thermite",
+          "name": "Ying",
           "wr": 0,
-          "rounds": 2,
-          "kd": 0.0,
-          "small": true
-        }
-      ],
-      "avoid": "Wamai na defesa (29% em 7 rounds)."
-    },
-    {
-      "name": "Border",
-      "matches": 12,
-      "seasonWR": 25.0,
-      "kd": 0.66,
-      "atkWR": 42.4,
-      "defWR": 35.9,
-      "def": [
+          "rounds": 8,
+          "kd": 0.86
+        },
         {
-          "name": "Doc",
+          "name": "Thatcher",
           "wr": 38,
           "rounds": 8,
           "kd": 1.0
         },
         {
-          "name": "Wamai",
-          "wr": 14,
-          "rounds": 7,
-          "kd": 0.57,
-          "small": true
-        },
-        {
-          "name": "Mute",
-          "wr": 50,
-          "rounds": 4,
-          "kd": 0.75,
-          "small": true
-        }
-      ],
-      "atk": [
-        {
-          "name": "Deimos",
-          "wr": 57,
-          "rounds": 7,
-          "kd": 0.8,
-          "small": true
-        },
-        {
-          "name": "Rauora",
-          "wr": 50,
-          "rounds": 4,
-          "kd": 0.5,
-          "small": true
-        },
-        {
           "name": "Thermite",
-          "wr": 0,
-          "rounds": 3,
-          "kd": 0.0,
-          "small": true
-        },
-        {
-          "name": "Ying",
-          "wr": 0,
-          "rounds": 2,
-          "kd": 0.5,
-          "small": true
-        }
-      ],
-      "avoid": "Wamai na defesa (14% em 7 rounds)."
-    },
-    {
-      "name": "Bank",
-      "matches": 8,
-      "seasonWR": 25.0,
-      "kd": 1.0,
-      "atkWR": 33.3,
-      "defWR": 25.0,
-      "def": [
-        {
-          "name": "Wamai",
-          "wr": 11,
-          "rounds": 9,
-          "kd": 0.75
-        },
-        {
-          "name": "Doc",
-          "wr": 0,
-          "rounds": 2,
-          "kd": 0.0,
-          "small": true
-        }
-      ],
-      "atk": [
-        {
-          "name": "Ying",
-          "wr": 33,
-          "rounds": 3,
-          "kd": 0.5,
-          "small": true
-        },
-        {
-          "name": "Rauora",
           "wr": 50,
-          "rounds": 2,
-          "kd": 1.0,
+          "rounds": 4,
+          "kd": 4.0,
           "small": true
         }
       ],
-      "avoid": "Wamai na defesa (11% em 9 rounds)."
+      "avoid": "Ying no ataque (0% em 8 rounds)."
     }
   ],
   "recentMatches": [
     {
-      "map": "Calypso Casino",
-      "w": true,
-      "kd": 0.0,
-      "rp": 36
-    },
-    {
-      "map": "Kanal",
+      "map": "Bank",
       "w": false,
-      "kd": 0.4,
-      "rp": -4
-    },
-    {
-      "map": "Lair",
-      "w": false,
-      "kd": 0.67,
-      "rp": -26
-    },
-    {
-      "map": "Border",
-      "w": false,
-      "kd": 0.2,
-      "rp": -24
-    },
-    {
-      "map": "Outback",
-      "w": true,
-      "kd": 4.0,
-      "rp": 34
-    },
-    {
-      "map": "Border",
-      "w": false,
-      "kd": 0.5,
-      "rp": -28
-    },
-    {
-      "map": "Villa",
-      "w": false,
-      "kd": 0.75,
-      "rp": -28
-    },
-    {
-      "map": "Outback",
-      "w": false,
-      "kd": 0.0,
-      "rp": -24
-    },
-    {
-      "map": "Lair",
-      "w": false,
-      "kd": 0.6,
-      "rp": -13
-    },
-    {
-      "map": "Border",
-      "w": false,
-      "kd": 0.25,
-      "rp": -32
+      "kd": 1.0,
+      "rp": -30
     },
     {
       "map": "Chalet",
+      "w": false,
+      "kd": 0.8,
+      "rp": -8
+    },
+    {
+      "map": "Oregon",
       "w": true,
-      "kd": 0.44,
-      "rp": 0
+      "kd": 6.0,
+      "rp": 31
+    },
+    {
+      "map": "Kanal",
+      "w": true,
+      "kd": 2.5,
+      "rp": 38
     },
     {
       "map": "Kafe Dostoyevsky",
       "w": true,
       "kd": 2.0,
-      "rp": 0
+      "rp": 39
+    },
+    {
+      "map": "Lair",
+      "w": false,
+      "kd": 3.67,
+      "rp": -2
     },
     {
       "map": "Villa",
-      "w": false,
-      "kd": 0.75,
-      "rp": -27
-    },
-    {
-      "map": "Oregon",
-      "w": false,
-      "kd": 0.25,
-      "rp": -22
-    },
-    {
-      "map": "Coastline",
       "w": true,
-      "kd": 1.25,
+      "kd": 1.0,
       "rp": 35
     },
     {
-      "map": "Villa",
-      "w": false,
-      "kd": 0.8,
-      "rp": -28
-    },
-    {
-      "map": "Consulate",
+      "map": "Border",
       "w": true,
-      "kd": 0.75,
-      "rp": 36
-    },
-    {
-      "map": "Kafe Dostoyevsky",
-      "w": false,
-      "kd": 0.83,
-      "rp": 0
-    },
-    {
-      "map": "Kanal",
-      "w": false,
-      "kd": 1.5,
-      "rp": -24
+      "kd": 7.0,
+      "rp": 32
     },
     {
       "map": "Nighthaven Labs",
       "w": false,
-      "kd": 0.2,
+      "kd": 1.75,
       "rp": -25
+    },
+    {
+      "map": "Border",
+      "w": true,
+      "kd": 0.33,
+      "rp": 35
+    },
+    {
+      "map": "Border",
+      "w": true,
+      "kd": 0.6,
+      "rp": 31
+    },
+    {
+      "map": "Fortress",
+      "w": true,
+      "kd": 0.0,
+      "rp": 31
+    },
+    {
+      "map": "Calypso Casino",
+      "w": true,
+      "kd": 1.5,
+      "rp": 31
+    },
+    {
+      "map": "Border",
+      "w": true,
+      "kd": 2.0,
+      "rp": 33
+    },
+    {
+      "map": "Oregon",
+      "w": true,
+      "kd": 3.0,
+      "rp": 34
+    },
+    {
+      "map": "Chalet",
+      "w": false,
+      "kd": 0.8,
+      "rp": -20
+    },
+    {
+      "map": "Kanal",
+      "w": false,
+      "kd": 0.25,
+      "rp": -26
+    },
+    {
+      "map": "Nighthaven Labs",
+      "w": false,
+      "kd": 0.0,
+      "rp": -25
+    },
+    {
+      "map": "Outback",
+      "w": false,
+      "kd": 0.33,
+      "rp": -29
+    },
+    {
+      "map": "Lair",
+      "w": false,
+      "kd": 1.0,
+      "rp": -5
     }
   ],
   "style": {
-    "rounds": 971,
-    "roundWR": 45.1,
-    "fb": 68,
-    "fd": 55,
-    "openPct": 12.7,
-    "esr": 55.0,
-    "kpr": 0.59,
-    "dpr": 0.68,
+    "rounds": 1211,
+    "roundWR": 47.7,
+    "fb": 85,
+    "fd": 72,
+    "openPct": 13.0,
+    "esr": 54.0,
+    "kpr": 0.6,
+    "dpr": 0.67,
     "apr": 0.19,
-    "hs": 52.0,
-    "clutchW": 21,
-    "clutchL": 154,
-    "clutchPct": 18.0,
+    "hs": 53.0,
+    "clutchW": 26,
+    "clutchL": 181,
+    "clutchPct": 17.1,
     "clutchBy": [
       [
-        10,
-        27
+        14,
+        34
       ],
       [
         7,
-        41
+        47
       ],
       [
         3,
+        51
+      ],
+      [
+        1,
         43
       ],
       [
         0,
-        35
-      ],
-      [
-        0,
-        28
+        31
       ]
     ],
     "multi": [
-      101,
-      26,
-      3,
+      120,
+      36,
+      4,
       0
     ],
-    "multiRounds": 130,
-    "multiPct": 13.4,
-    "atkRoundWR": 44.2,
+    "multiRounds": 160,
+    "multiPct": 13.2,
+    "atkRoundWR": 46.6,
     "atkRounds": [
-      214,
-      484
+      278,
+      597
     ],
-    "defRoundWR": 46.0,
+    "defRoundWR": 48.9,
     "defRounds": [
-      224,
-      487
+      300,
+      614
     ]
   },
   "opsMaps": {
     "Wamai": [
       [
-        "Consulate",
-        10,
+        "Kafe Dostoyevsky",
         6,
-        6,
-        6
-      ],
-      [
-        "Chalet",
-        12,
-        7,
-        7,
-        10
-      ],
-      [
-        "Lair",
-        6,
-        3,
-        8,
-        5
-      ],
-      [
-        "Border",
-        7,
-        1,
+        2,
         4,
-        7
+        4
+      ],
+      [
+        "Outback",
+        5,
+        4,
+        2,
+        3
       ],
       [
         "Theme Park",
@@ -2310,32 +2275,11 @@
         5
       ],
       [
-        "Outback",
-        2,
-        2,
-        1,
-        0
-      ],
-      [
-        "Fortress",
-        15,
+        "Consulate",
         10,
-        9,
-        11
-      ],
-      [
-        "Clubhouse",
-        19,
-        9,
-        22,
-        12
-      ],
-      [
-        "Bank",
-        9,
-        1,
         6,
-        8
+        6,
+        6
       ],
       [
         "Calypso Casino",
@@ -2345,20 +2289,6 @@
         1
       ],
       [
-        "Kafe Dostoyevsky",
-        6,
-        2,
-        4,
-        4
-      ],
-      [
-        "Villa",
-        26,
-        14,
-        22,
-        17
-      ],
-      [
         "Skyscraper",
         22,
         13,
@@ -2366,11 +2296,11 @@
         14
       ],
       [
-        "Coastline",
+        "Clubhouse",
         19,
-        8,
-        10,
-        15
+        9,
+        22,
+        12
       ],
       [
         "Nighthaven Labs",
@@ -2380,6 +2310,20 @@
         5
       ],
       [
+        "Lair",
+        7,
+        4,
+        9,
+        5
+      ],
+      [
+        "Border",
+        10,
+        3,
+        6,
+        9
+      ],
+      [
         "Kanal",
         6,
         4,
@@ -2387,69 +2331,62 @@
         3
       ],
       [
-        "Oregon",
+        "Villa",
+        26,
+        14,
+        22,
+        17
+      ],
+      [
+        "Chalet",
+        12,
         7,
+        7,
+        10
+      ],
+      [
+        "Coastline",
+        19,
+        8,
+        10,
+        15
+      ],
+      [
+        "Oregon",
+        10,
+        3,
         2,
-        2,
-        6
+        9
+      ],
+      [
+        "Fortress",
+        15,
+        10,
+        9,
+        11
+      ],
+      [
+        "Bank",
+        9,
+        1,
+        6,
+        8
       ]
     ],
     "Rauora": [
       [
         "Border",
-        4,
+        5,
         2,
-        1,
-        2
-      ],
-      [
-        "Fortress",
-        4,
-        1,
-        1,
+        3,
         3
       ],
       [
         "Chalet",
-        8,
-        4,
-        8,
-        3
-      ],
-      [
-        "Bank",
-        2,
-        1,
-        2,
-        2
-      ],
-      [
-        "Lair",
-        1,
-        0,
-        1,
-        1
-      ],
-      [
-        "Oregon",
-        3,
-        1,
-        2,
-        3
-      ],
-      [
-        "Outback",
-        4,
-        1,
-        4,
-        2
-      ],
-      [
-        "Villa",
-        19,
         9,
-        12,
-        12
+        5,
+        9,
+        3
       ],
       [
         "Kafe Dostoyevsky",
@@ -2459,11 +2396,46 @@
         8
       ],
       [
+        "Outback",
+        9,
+        5,
+        7,
+        4
+      ],
+      [
+        "Fortress",
+        4,
+        1,
+        1,
+        3
+      ],
+      [
+        "Villa",
+        19,
+        9,
+        12,
+        12
+      ],
+      [
         "Clubhouse",
         13,
         9,
         9,
         4
+      ],
+      [
+        "Bank",
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        "Oregon",
+        3,
+        1,
+        2,
+        3
       ],
       [
         "Coastline",
@@ -2473,11 +2445,11 @@
         7
       ],
       [
-        "Consulate",
-        7,
-        4,
-        5,
-        5
+        "Lair",
+        1,
+        0,
+        1,
+        1
       ],
       [
         "Theme Park",
@@ -2506,85 +2478,22 @@
         4,
         5,
         5
+      ],
+      [
+        "Consulate",
+        7,
+        4,
+        5,
+        5
       ]
     ],
     "Deimos": [
       [
-        "Lair",
-        6,
-        4,
-        3,
-        5
-      ],
-      [
-        "Coastline",
-        8,
-        3,
-        2,
-        7
-      ],
-      [
-        "Outback",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Theme Park",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Fortress",
-        17,
-        11,
-        12,
-        11
-      ],
-      [
-        "Clubhouse",
-        1,
-        0,
-        1,
-        1
-      ],
-      [
-        "Nighthaven Labs",
-        4,
-        2,
-        1,
-        3
-      ],
-      [
         "Chalet",
+        5,
         3,
-        2,
-        1,
-        2
-      ],
-      [
-        "Oregon",
         3,
-        1,
-        0,
         3
-      ],
-      [
-        "Consulate",
-        6,
-        3,
-        2,
-        5
-      ],
-      [
-        "Border",
-        7,
-        4,
-        4,
-        5
       ],
       [
         "Villa",
@@ -2594,11 +2503,18 @@
         8
       ],
       [
-        "Calypso Casino",
-        6,
+        "Clubhouse",
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        "Coastline",
+        8,
+        3,
         2,
-        2,
-        6
+        7
       ],
       [
         "Kafe Dostoyevsky",
@@ -2609,133 +2525,89 @@
       ],
       [
         "Kanal",
-        5,
-        2,
-        1,
-        4
-      ]
-    ],
-    "Mute": [
+        13,
+        7,
+        9,
+        9
+      ],
       [
         "Oregon",
         6,
-        2,
-        4,
+        1,
+        1,
         6
       ],
       [
-        "Skyscraper",
+        "Bank",
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        "Calypso Casino",
+        11,
+        4,
+        4,
+        10
+      ],
+      [
+        "Fortress",
+        19,
+        13,
+        12,
+        11
+      ],
+      [
+        "Theme Park",
         1,
         0,
         0,
         1
       ],
       [
-        "Clubhouse",
-        6,
-        2,
-        2,
-        6
-      ],
-      [
-        "Outback",
-        3,
-        2,
-        0,
-        3
-      ],
-      [
-        "Nighthaven Labs",
-        5,
-        2,
-        1,
-        5
-      ],
-      [
-        "Chalet",
-        5,
-        3,
-        1,
-        3
-      ],
-      [
-        "Fortress",
-        6,
-        2,
-        2,
-        5
-      ],
-      [
         "Consulate",
-        5,
-        1,
-        2,
-        4
-      ],
-      [
-        "Calypso Casino",
-        13,
-        7,
         6,
-        10
-      ],
-      [
-        "Kanal",
         3,
-        1,
-        0,
-        3
-      ],
-      [
-        "Lair",
-        4,
-        3,
-        4,
-        3
-      ],
-      [
-        "Kafe Dostoyevsky",
-        4,
-        1,
-        1,
-        4
-      ],
-      [
-        "Coastline",
-        6,
-        1,
         2,
         5
-      ],
-      [
-        "Villa",
-        8,
-        5,
-        4,
-        4
       ],
       [
         "Border",
+        11,
+        8,
+        4,
+        7
+      ],
+      [
+        "Lair",
+        8,
+        5,
+        7,
+        5
+      ],
+      [
+        "Nighthaven Labs",
+        8,
         4,
         2,
+        5
+      ],
+      [
+        "Outback",
+        5,
         3,
-        4
+        2,
+        3
       ]
     ],
     "Doc": [
       [
-        "Clubhouse",
-        1,
-        1,
-        0,
-        0
-      ],
-      [
-        "Border",
-        8,
+        "Skyscraper",
         3,
-        5,
-        5
+        1,
+        2,
+        2
       ],
       [
         "Villa",
@@ -2745,60 +2617,18 @@
         3
       ],
       [
-        "Chalet",
-        5,
-        2,
-        2,
-        4
-      ],
-      [
-        "Nighthaven Labs",
-        4,
-        3,
-        3,
-        4
-      ],
-      [
         "Fortress",
-        3,
-        0,
-        1,
-        3
-      ],
-      [
-        "Lair",
-        3,
-        0,
-        1,
-        3
-      ],
-      [
-        "Kafe Dostoyevsky",
         5,
         1,
-        4,
+        1,
         4
       ],
       [
-        "Calypso Casino",
-        1,
-        1,
-        0,
-        0
-      ],
-      [
-        "Bank",
-        2,
-        0,
-        0,
-        2
-      ],
-      [
-        "Skyscraper",
-        3,
-        1,
-        2,
-        2
+        "Kanal",
+        9,
+        5,
+        9,
+        4
       ],
       [
         "Consulate",
@@ -2808,18 +2638,18 @@
         1
       ],
       [
-        "Oregon",
-        4,
+        "Clubhouse",
         1,
-        2,
-        3
+        1,
+        0,
+        0
       ],
       [
         "Outback",
-        2,
-        0,
-        0,
-        2
+        6,
+        3,
+        3,
+        4
       ],
       [
         "Coastline",
@@ -2829,51 +2659,179 @@
         5
       ],
       [
-        "Kanal",
+        "Nighthaven Labs",
+        11,
+        8,
+        10,
+        8
+      ],
+      [
+        "Calypso Casino",
+        8,
+        7,
+        6,
+        2
+      ],
+      [
+        "Bank",
+        6,
+        2,
+        1,
+        4
+      ],
+      [
+        "Lair",
+        6,
+        1,
+        3,
+        5
+      ],
+      [
+        "Border",
+        8,
+        3,
+        5,
+        5
+      ],
+      [
+        "Kafe Dostoyevsky",
+        6,
+        2,
+        4,
+        4
+      ],
+      [
+        "Chalet",
+        7,
+        2,
+        3,
+        6
+      ],
+      [
+        "Oregon",
+        14,
+        8,
+        16,
+        8
+      ]
+    ],
+    "Mute": [
+      [
+        "Villa",
+        8,
+        5,
+        4,
+        4
+      ],
+      [
+        "Coastline",
+        6,
+        1,
+        2,
+        5
+      ],
+      [
+        "Fortress",
+        6,
+        2,
+        2,
+        5
+      ],
+      [
+        "Nighthaven Labs",
+        6,
+        2,
+        1,
+        6
+      ],
+      [
+        "Kafe Dostoyevsky",
         4,
         1,
+        1,
+        4
+      ],
+      [
+        "Outback",
+        7,
         4,
+        3,
+        7
+      ],
+      [
+        "Oregon",
+        7,
+        3,
+        4,
+        7
+      ],
+      [
+        "Border",
+        4,
+        2,
+        3,
+        4
+      ],
+      [
+        "Chalet",
+        5,
+        3,
+        1,
         3
+      ],
+      [
+        "Consulate",
+        5,
+        1,
+        2,
+        4
+      ],
+      [
+        "Clubhouse",
+        6,
+        2,
+        2,
+        6
+      ],
+      [
+        "Calypso Casino",
+        17,
+        9,
+        7,
+        13
+      ],
+      [
+        "Skyscraper",
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        "Kanal",
+        5,
+        2,
+        2,
+        4
+      ],
+      [
+        "Lair",
+        6,
+        3,
+        4,
+        5
       ]
     ],
     "Thermite": [
       [
-        "Lair",
-        3,
-        1,
-        3,
-        1
-      ],
-      [
-        "Coastline",
-        3,
-        2,
-        5,
-        1
-      ],
-      [
-        "Kanal",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Kafe Dostoyevsky",
+        "Clubhouse",
         2,
         1,
-        3,
-        0
+        1,
+        1
       ],
       [
-        "Border",
-        3,
-        0,
-        0,
-        3
-      ],
-      [
-        "Oregon",
+        "Fortress",
         2,
         0,
         0,
@@ -2887,25 +2845,39 @@
         7
       ],
       [
-        "Chalet",
+        "Outback",
         2,
         2,
         1,
-        2
+        0
       ],
       [
-        "Consulate",
+        "Nighthaven Labs",
+        5,
+        2,
+        3,
+        4
+      ],
+      [
+        "Lair",
         4,
-        1,
         2,
-        3
+        4,
+        1
       ],
       [
-        "Clubhouse",
+        "Border",
+        5,
+        1,
+        1,
+        4
+      ],
+      [
+        "Kanal",
+        4,
         2,
-        1,
-        1,
-        1
+        0,
+        3
       ],
       [
         "Theme Park",
@@ -2915,35 +2887,42 @@
         1
       ],
       [
-        "Fortress",
+        "Kafe Dostoyevsky",
         2,
-        0,
-        0,
-        2
+        1,
+        3,
+        0
       ],
       [
-        "Nighthaven Labs",
+        "Consulate",
         4,
+        1,
         2,
-        3,
         3
       ],
       [
-        "Outback",
+        "Chalet",
         2,
         2,
-        1,
-        0
-      ]
-    ],
-    "Ying": [
-      [
-        "Border",
-        2,
-        0,
         1,
         2
       ],
+      [
+        "Coastline",
+        3,
+        2,
+        5,
+        1
+      ],
+      [
+        "Oregon",
+        2,
+        0,
+        0,
+        2
+      ]
+    ],
+    "Ying": [
       [
         "Bank",
         3,
@@ -2952,55 +2931,6 @@
         2
       ],
       [
-        "Calypso Casino",
-        3,
-        2,
-        1,
-        3
-      ],
-      [
-        "Fortress",
-        5,
-        2,
-        3,
-        2
-      ],
-      [
-        "Clubhouse",
-        6,
-        2,
-        5,
-        5
-      ],
-      [
-        "Kafe Dostoyevsky",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Lair",
-        5,
-        0,
-        4,
-        5
-      ],
-      [
-        "Chalet",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Consulate",
-        2,
-        1,
-        1,
-        1
-      ],
-      [
         "Theme Park",
         2,
         2,
@@ -3015,30 +2945,7 @@
         3
       ],
       [
-        "Skyscraper",
-        1,
-        1,
-        1,
-        1
-      ],
-      [
-        "Nighthaven Labs",
-        1,
-        1,
-        0,
-        0
-      ]
-    ],
-    "Thatcher": [
-      [
-        "Kanal",
-        4,
-        2,
-        4,
-        0
-      ],
-      [
-        "Outback",
+        "Kafe Dostoyevsky",
         1,
         0,
         0,
@@ -3046,224 +2953,261 @@
       ],
       [
         "Lair",
+        8,
+        0,
         6,
-        3,
-        2,
-        3
-      ],
-      [
-        "Nighthaven Labs",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Fortress",
-        3,
-        1,
-        3,
-        2
-      ],
-      [
-        "Calypso Casino",
-        7,
-        5,
-        4,
-        3
-      ],
-      [
-        "Villa",
-        3,
-        0,
-        1,
-        2
-      ],
-      [
-        "Chalet",
-        2,
-        2,
-        3,
-        0
-      ],
-      [
-        "Consulate",
-        2,
-        2,
-        3,
-        0
-      ],
-      [
-        "Kafe Dostoyevsky",
-        1,
-        1,
-        0,
-        1
-      ],
-      [
-        "Clubhouse",
-        3,
-        1,
-        0,
-        0
-      ]
-    ],
-    "Clash": [
-      [
-        "Calypso Casino",
-        7,
-        5,
-        1,
-        4
-      ],
-      [
-        "Chalet",
-        1,
-        0,
-        1,
-        0
-      ],
-      [
-        "Kafe Dostoyevsky",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Villa",
-        4,
-        1,
-        3,
-        4
-      ],
-      [
-        "Coastline",
-        2,
-        2,
-        0,
-        0
-      ],
-      [
-        "Nighthaven Labs",
-        3,
-        1,
-        0,
-        3
-      ],
-      [
-        "Consulate",
-        1,
-        1,
-        0,
-        1
-      ],
-      [
-        "Fortress",
-        1,
-        1,
-        0,
-        0
-      ],
-      [
-        "Clubhouse",
-        1,
-        0,
-        0,
-        1
+        7
       ],
       [
         "Skyscraper",
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "Nighthaven Labs",
         3,
+        2,
         3,
+        1
+      ],
+      [
+        "Border",
+        2,
+        0,
+        1,
+        2
+      ],
+      [
+        "Consulate",
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        "Calypso Casino",
+        3,
+        2,
+        1,
+        3
+      ],
+      [
+        "Fortress",
+        6,
+        2,
+        3,
+        3
+      ],
+      [
+        "Clubhouse",
+        6,
+        2,
+        5,
+        5
+      ],
+      [
+        "Chalet",
+        1,
+        0,
         0,
         1
       ]
     ],
-    "Nomad": [
+    "Thatcher": [
+      [
+        "Fortress",
+        3,
+        1,
+        3,
+        2
+      ],
+      [
+        "Chalet",
+        2,
+        2,
+        3,
+        0
+      ],
+      [
+        "Consulate",
+        2,
+        2,
+        3,
+        0
+      ],
+      [
+        "Lair",
+        8,
+        3,
+        5,
+        5
+      ],
+      [
+        "Nighthaven Labs",
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        "Clubhouse",
+        3,
+        1,
+        0,
+        0
+      ],
       [
         "Calypso Casino",
+        11,
+        8,
+        6,
+        5
+      ],
+      [
+        "Kafe Dostoyevsky",
         1,
         1,
         0,
         1
+      ],
+      [
+        "Kanal",
+        5,
+        2,
+        4,
+        1
+      ],
+      [
+        "Villa",
+        3,
+        0,
+        1,
+        2
       ],
       [
         "Outback",
         1,
-        1,
-        0,
-        0
-      ],
-      [
-        "Kanal",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Fortress",
-        5,
-        2,
-        1,
-        3
-      ],
-      [
-        "Villa",
-        7,
-        3,
-        2,
-        4
-      ],
-      [
-        "Chalet",
-        5,
-        3,
-        6,
-        2
-      ],
-      [
-        "Kafe Dostoyevsky",
-        1,
         0,
         0,
         1
       ]
+    ],
+    "Solis": [
+      [
+        "Chalet",
+        5,
+        3,
+        4,
+        3
+      ],
+      [
+        "Border",
+        15,
+        8,
+        10,
+        11
+      ],
+      [
+        "Bank",
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        "Villa",
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "Kafe Dostoyevsky",
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "Kanal",
+        6,
+        3,
+        3,
+        5
+      ],
+      [
+        "Outback",
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        "Oregon",
+        5,
+        4,
+        2,
+        4
+      ],
+      [
+        "Nighthaven Labs",
+        1,
+        1,
+        2,
+        0
+      ]
+    ],
+    "Osa": [
+      [
+        "Border",
+        24,
+        17,
+        15,
+        11
+      ],
+      [
+        "Kafe Dostoyevsky",
+        1,
+        1,
+        1,
+        0
+      ]
     ]
   },
   "rpRate": {
-    "win": 35.5,
-    "loss": -24.4,
-    "n": 156
+    "win": 34.9,
+    "loss": -23.8,
+    "n": 197
   },
   "tilt": {
     "afterLoss": [
-      32,
-      75
+      36,
+      84
     ],
     "afterWin": [
-      16,
-      49
+      30,
+      69
     ],
-    "sessions": 57,
-    "matches": 181,
+    "sessions": 69,
+    "matches": 222,
     "byGame": [
       [
-        24,
-        57
+        32,
+        69
       ],
       [
-        20,
-        44
+        25,
+        55
       ],
       [
-        11,
-        30
+        16,
+        37
       ],
       [
-        17,
-        50
+        25,
+        61
       ]
     ],
     "hours": {
@@ -3272,453 +3216,453 @@
         4
       ],
       "tarde": [
-        16,
-        39
+        26,
+        60
       ],
       "noite": [
-        51,
-        123
+        66,
+        140
       ],
       "madrugada": [
-        3,
-        15
+        4,
+        18
       ]
     }
   },
   "squad": {
     "solo": [
-      44,
-      91,
-      411,
-      323,
-      351
+      50,
+      99,
+      457,
+      340,
+      528
     ],
     "together": [
-      28,
-      90,
-      321,
-      514,
-      -498
+      48,
+      123,
+      424,
+      641,
+      -106
     ],
     "with": {
-      "brunoprufer": 50,
-      "laprufer": 75
+      "laprufer": 95,
+      "brunoprufer": 67
     },
-    "n": 181,
+    "n": 222,
     "perFriend": {
       "brunoprufer": [
-        5,
-        15
+        11,
+        28
       ],
       "laprufer": [
-        12,
-        40
+        23,
+        56
       ]
     },
     "trio": [
-      11,
-      35
+      14,
+      39
     ]
   },
   "coach": {
-    "matches": 164,
-    "rounds": 989,
+    "matches": 204,
+    "rounds": 1229,
     "lastAlive": {
       "atk": [
-        103,
-        279
+        118,
+        330
       ],
       "def": [
-        71,
-        302
+        89,
+        367
       ]
     },
     "lastAliveRef": {
       "atk": [
-        175,
-        743
+        217,
+        905
       ],
       "def": [
-        201,
-        772
+        246,
+        960
       ]
     },
     "firstDeath": {
       "atk": [
-        42,
-        492
+        53,
+        605
       ],
       "def": [
-        65,
-        497
+        88,
+        624
       ]
     },
     "firstDeathRef": {
       "atk": [
-        268,
-        1711
+        326,
+        2071
       ],
       "def": [
-        283,
-        1658
+        344,
+        2049
       ]
     },
     "alone": {
       "atk": [
-        7,
-        103,
-        3.0
+        8,
+        118,
+        2.9
       ],
       "def": [
-        9,
-        71,
+        13,
+        89,
         3.1
       ]
     },
     "sideRounds": {
       "atk": [
-        218,
-        492
+        282,
+        605
       ],
       "def": [
-        231,
-        497
+        306,
+        624
       ]
     },
     "hardBreach": {
       "with": [
-        137,
-        273
+        174,
+        336
       ],
       "without": [
-        81,
-        219
+        108,
+        269
       ],
       "self": [
-        20,
-        53
+        27,
+        63
       ]
     },
     "opening": {
       "kill": [
-        301,
-        488
+        401,
+        623
       ],
       "death": [
-        147,
-        500
+        186,
+        605
       ]
     },
     "multi": {
       "twoPlus": [
-        79,
-        133
+        99,
+        163
       ],
       "oneOrLess": [
-        370,
-        856
+        489,
+        1066
       ]
     },
     "kills": {
-      "total": 588,
-      "lostRounds": 269,
-      "alone": 93,
-      "aloneLost": 72
+      "total": 738,
+      "lostRounds": 318,
+      "alone": 111,
+      "aloneLost": 84
     },
     "trades": {
-      "mateDeaths": 2897,
-      "byMe": 191,
-      "byOthers": 642,
-      "myDeaths": 657,
-      "meTraded": 182
+      "mateDeaths": 3548,
+      "byMe": 232,
+      "byOthers": 838,
+      "myDeaths": 800,
+      "meTraded": 226
     },
     "states": {
       "5v4": [
-        301,
-        488
+        401,
+        623
       ],
       "4v4": [
-        207,
-        501
+        273,
+        619
       ],
       "4v5": [
-        148,
-        501
+        187,
+        606
       ],
       "5v3": [
-        196,
-        238
+        263,
+        313
       ],
       "3v5": [
-        46,
-        250
+        52,
+        297
       ],
       "3v3": [
-        167,
-        387
+        213,
+        463
       ],
       "2v2": [
-        128,
-        293
+        165,
+        361
       ]
     },
     "killTiming": {
       "meEarly": [
-        134,
-        588
+        171,
+        738
       ],
       "meLate": [
-        188,
-        588
+        235,
+        738
       ],
       "refEarly": [
-        1011,
-        3724
+        1239,
+        4620
       ],
       "refLate": [
-        1167,
-        3724
+        1429,
+        4620
       ]
     },
     "score": {
       "led20": [
-        31,
-        41
+        46,
+        58
       ],
       "trail02": [
-        4,
-        52
+        5,
+        60
       ],
       "ot": [
-        18,
-        41
+        24,
+        52
       ],
       "otRounds": [
-        45,
-        102
+        60,
+        128
       ]
     },
     "pressure": {
       "mine": [
-        65,
-        138
+        90,
+        184
       ],
       "theirs": [
-        73,
-        171
+        87,
+        200
       ]
     },
     "decisive": {
       "part": [
-        286,
-        329
+        360,
+        411
       ],
       "partNormal": [
-        567,
-        660
+        697,
+        818
       ],
       "partRef": [
-        1011,
-        1081
+        1243,
+        1329
       ],
       "withFace": [
-        109,
-        286
+        147,
+        360
       ],
       "noFace": [
-        33,
-        43
+        41,
+        51
       ]
     },
     "advantage": {
       "any": [
-        442,
-        697
+        581,
+        882
       ],
       "plus2": [
-        386,
-        448
+        513,
+        593
       ],
       "enemy": [
-        532,
-        731
+        630,
+        883
       ],
-      "lost": 255,
+      "lost": 301,
       "lostMe": {
-        "ghost": 28,
-        "died": 215,
-        "diedDry": 183,
-        "kill": 12
+        "ghost": 30,
+        "died": 257,
+        "diedDry": 218,
+        "kill": 14
       },
       "lostTeamDeaths": [
-        906,
-        1070
+        1063,
+        1268
       ]
     },
     "postClutch": {
       "afterLost": [
-        59,
-        132
+        68,
+        156
       ],
       "afterWon": [
-        6,
-        15
+        8,
+        18
       ],
       "afterAnyLost": [
-        194,
-        443
+        241,
+        529
       ]
     },
     "noKill": {
       "alive": [
-        118,
-        136
+        151,
+        172
       ],
       "died": [
-        117,
-        432
+        150,
+        530
       ],
       "diedWithKill": [
-        53,
-        232
+        68,
+        277
       ]
     },
     "rival": {
       "with": [
-        10,
-        38
+        15,
+        47
       ],
       "without": [
-        56,
-        126
+        76,
+        157
       ]
     },
     "teams": {
-      "meRP": 2642,
-      "matesRP": 2916,
-      "enemiesRP": 2861,
-      "matesKD": 0.96,
-      "enemiesKD": 1.05,
-      "teamKills": 3388,
-      "enemyKills": 3573
+      "meRP": 2660,
+      "matesRP": 2982,
+      "enemiesRP": 2927,
+      "matesKD": 1.01,
+      "enemiesKD": 1.0,
+      "teamKills": 4327,
+      "enemyKills": 4368
     },
     "clutchBy": [
       [
-        8,
-        24
+        12,
+        31
       ],
       [
         4,
-        39
+        46
       ],
       [
         3,
+        52
+      ],
+      [
+        2,
         44
       ],
       [
-        1,
-        37
-      ],
-      [
         0,
-        30
+        34
       ]
     ],
     "clutchByRef": [
       [
-        41,
-        64
+        54,
+        86
       ],
       [
-        35,
-        119
+        44,
+        139
       ],
       [
-        13,
-        100
+        17,
+        130
       ],
       [
-        3,
-        58
+        4,
+        68
       ],
       [
         2,
-        35
+        40
       ]
     ],
     "refLabel": "outros jogadores com K/D 1,2+ nessas mesmas partidas",
     "opsRole": {
       "Wamai": [
-        182,
-        95,
-        53,
-        23,
-        37,
-        31,
-        140
+        192,
+        101,
+        55,
+        25,
+        38,
+        32,
+        144
       ],
       "Deimos": [
-        84,
-        39,
-        19,
-        12,
-        7,
-        8,
-        39
+        119,
+        59,
+        34,
+        15,
+        13,
+        14,
+        60
       ],
       "Dokkaebi": [
-        19,
+        23,
+        7,
         6,
-        5,
         1,
         1,
         1,
         6
       ],
       "Rauora": [
-        126,
-        60,
-        55,
+        133,
+        65,
+        59,
         9,
-        13,
-        31,
-        89
+        14,
+        34,
+        95
       ],
       "Rook": [
-        13,
-        6,
-        4,
+        14,
+        7,
+        5,
         4,
         2,
         0,
-        5
+        6
       ],
       "Mute": [
-        79,
-        34,
-        13,
-        14,
-        5,
-        11,
-        33
+        93,
+        40,
+        15,
+        17,
+        7,
+        12,
+        39
       ],
       "Doc": [
-        59,
+        104,
+        52,
+        39,
+        12,
         22,
         15,
-        7,
-        10,
-        8,
-        35
+        74
       ],
       "Ying": [
-        35,
-        12,
-        8,
-        3,
+        41,
+        13,
+        10,
+        4,
         2,
-        8,
-        18
+        10,
+        23
       ],
       "Zero": [
         20,
@@ -3729,168 +3673,195 @@
         4,
         7
       ],
+      "Melusi": [
+        11,
+        4,
+        2,
+        1,
+        2,
+        1,
+        7
+      ],
       "Twitch": [
-        15,
-        9,
-        9,
+        20,
+        11,
+        12,
         3,
         2,
         4,
         10
       ],
       "Nomad": [
-        21,
+        23,
+        11,
         10,
-        9,
         1,
         4,
-        3,
-        10
+        4,
+        11
       ],
       "Unknown": [
-        13,
-        8,
-        13,
+        15,
+        9,
+        15,
         0,
         0,
         0,
         0
       ],
       "Thatcher": [
-        33,
-        17,
+        40,
         20,
+        22,
         3,
         1,
-        13,
-        20
+        15,
+        25
       ],
       "Kaid": [
-        15,
-        7,
-        5,
-        1,
+        18,
+        9,
+        6,
+        2,
         3,
-        1,
-        8
+        2,
+        9
+      ],
+      "Solis": [
+        36,
+        21,
+        9,
+        11,
+        10,
+        6,
+        22
       ],
       "Osa": [
-        13,
-        8,
-        6,
-        1,
-        1,
-        3,
-        7
+        25,
+        18,
+        14,
+        2,
+        2,
+        7,
+        16
       ],
       "Bandit": [
-        12,
+        13,
+        7,
         6,
-        5,
         1,
         4,
         2,
-        12
+        13
       ],
       "Clash": [
-        24,
-        14,
-        9,
+        25,
+        15,
+        10,
         2,
         0,
         2,
         5
       ],
       "Thermite": [
-        41,
-        16,
-        14,
-        3,
+        48,
+        20,
+        17,
+        4,
         6,
-        8,
-        27
+        9,
+        29
       ],
       "Tachanka": [
-        17,
-        10,
-        7,
+        25,
+        14,
+        8,
         2,
         1,
-        4,
-        9
+        7,
+        17
       ],
       "Lion": [
-        17,
-        5,
+        20,
         7,
+        10,
         0,
-        2,
         3,
-        9
+        4,
+        13
       ],
       "Ace": [
-        11,
-        3,
+        13,
+        5,
         3,
         0,
         1,
         4,
+        12
+      ],
+      "Kali": [
+        19,
+        11,
+        10,
+        3,
+        0,
+        5,
         11
       ]
     },
     "lobby": {
       "randomKD": [
-        2284,
-        2421,
-        0.94
+        2886,
+        2923,
+        0.99
       ],
       "randomFK": [
-        339,
-        384
+        425,
+        452
       ],
       "enemyFK": [
-        497,
-        487
+        605,
+        622
       ],
       "hold": [
-        58,
-        71
+        80,
+        96
       ],
       "fold": [
-        8,
-        92
+        11,
+        107
       ],
       "meTop": [
-        12,
-        24
+        15,
+        29
       ],
       "meNotTop": [
-        54,
-        140
+        76,
+        175
       ],
-      "rpEdge": -255,
-      "rpEdgeWith": -664,
-      "rpEdgeSolo": 101,
+      "rpEdge": -303,
+      "rpEdgeWith": -649,
+      "rpEdgeSolo": 102,
       "friends": {
         "laprufer": {
-          "w": 17,
-          "n": 60,
-          "k": 228,
-          "d": 289,
-          "kd": 0.79,
-          "fk": 23,
-          "fd": 27,
-          "clutch": 4
+          "w": 31,
+          "n": 80,
+          "k": 323,
+          "d": 371,
+          "kd": 0.87,
+          "fk": 33,
+          "fd": 33,
+          "clutch": 8
         },
         "brunoprufer": {
-          "w": 15,
-          "n": 45,
-          "k": 288,
-          "d": 201,
-          "kd": 1.43,
-          "fk": 58,
-          "fd": 31,
-          "clutch": 8
+          "w": 24,
+          "n": 62,
+          "k": 382,
+          "d": 273,
+          "kd": 1.4,
+          "fk": 77,
+          "fd": 45,
+          "clutch": 10
         }
       }
     },
@@ -3899,82 +3870,82 @@
       "min": 100,
       "me": {
         "atk": {
-          "n": 486,
-          "ok": 20,
-          "od": 20,
-          "tfd": 42,
-          "close": 98,
-          "surv": 183,
-          "kills": 282,
-          "deaths": 303,
-          "traded": 82
+          "n": 599,
+          "ok": 24,
+          "od": 26,
+          "tfd": 53,
+          "close": 123,
+          "surv": 235,
+          "kills": 348,
+          "deaths": 364,
+          "traded": 97
         },
         "def": {
-          "n": 489,
-          "ok": 49,
-          "od": 36,
-          "tfd": 65,
-          "close": 76,
-          "surv": 128,
-          "kills": 306,
-          "deaths": 361,
-          "traded": 103
+          "n": 614,
+          "ok": 62,
+          "od": 47,
+          "tfd": 88,
+          "close": 95,
+          "surv": 171,
+          "kills": 390,
+          "deaths": 443,
+          "traded": 132
         }
       },
       "ref": {
         "atk": {
-          "n": 4389,
-          "ok": 482,
-          "od": 449,
-          "tfd": 896,
-          "close": 795,
-          "surv": 1341,
-          "kills": 3267,
-          "deaths": 3048,
-          "traded": 960
+          "n": 5466,
+          "ok": 602,
+          "od": 556,
+          "tfd": 1113,
+          "close": 985,
+          "surv": 1631,
+          "kills": 4089,
+          "deaths": 3835,
+          "traded": 1227
         },
         "def": {
-          "n": 4386,
-          "ok": 423,
-          "od": 470,
-          "tfd": 884,
-          "close": 731,
-          "surv": 1193,
-          "kills": 3049,
-          "deaths": 3193,
-          "traded": 910
+          "n": 5451,
+          "ok": 524,
+          "od": 584,
+          "tfd": 1095,
+          "close": 902,
+          "surv": 1457,
+          "kills": 3808,
+          "deaths": 3994,
+          "traded": 1145
         }
       },
       "mix": {
         "atk": {
           "entrada": [
-            202,
-            95
+            229,
+            111
           ],
           "info": [
-            141,
-            58
+            183,
+            81
           ],
           "suporte": [
-            90,
-            42
+            124,
+            60
           ],
           "breach": [
-            53,
-            20
+            63,
+            27
           ]
         },
         "def": {
           "ancora": [
-            442,
-            212
-          ],
-          "roam": [
-            26,
-            7
+            536,
+            267
           ],
           "info": [
-            21,
+            49,
+            26
+          ],
+          "roam": [
+            29,
             7
           ]
         }
@@ -3983,101 +3954,101 @@
         "atk": [
           [
             "Rauora",
-            126,
-            60,
-            89
+            133,
+            65,
+            95
           ],
           [
             "Deimos",
-            84,
-            39,
-            39
+            119,
+            59,
+            60
           ],
           [
             "Thermite",
-            41,
-            16,
-            27
+            48,
+            20,
+            29
           ],
           [
             "Ying",
-            35,
-            12,
-            18
+            41,
+            13,
+            23
           ],
           [
             "Thatcher",
-            33,
-            17,
-            20
-          ],
-          [
-            "Nomad",
-            21,
-            10,
-            10
-          ],
-          [
-            "Zero",
+            40,
             20,
-            7,
-            7
+            25
+          ],
+          [
+            "Osa",
+            25,
+            18,
+            16
           ],
           [
             "Dokkaebi",
-            19,
-            6,
+            23,
+            7,
             6
+          ],
+          [
+            "Nomad",
+            23,
+            11,
+            11
           ]
         ],
         "def": [
           [
             "Wamai",
-            182,
-            95,
-            140
-          ],
-          [
-            "Mute",
-            79,
-            34,
-            33
+            192,
+            101,
+            144
           ],
           [
             "Doc",
-            59,
-            22,
-            35
+            104,
+            52,
+            74
+          ],
+          [
+            "Mute",
+            93,
+            40,
+            39
+          ],
+          [
+            "Solis",
+            36,
+            21,
+            22
           ],
           [
             "Clash",
-            24,
-            14,
+            25,
+            15,
             5
           ],
           [
             "Tachanka",
-            17,
-            10,
-            9
+            25,
+            14,
+            17
           ],
           [
             "Kaid",
-            15,
-            7,
-            8
+            18,
+            9,
+            9
           ],
           [
             "Rook",
-            13,
-            6,
-            5
-          ],
-          [
-            "Bandit",
-            12,
-            6,
-            12
+            14,
+            7,
+            6
           ]
         ]
       },
@@ -4094,30 +4065,30 @@
     },
     "trend": {
       "last": {
-        "w": 5,
+        "w": 11,
         "n": 15,
-        "kd": 0.57,
+        "kd": 1.71,
         "esr": [
-          5,
-          13
+          7,
+          15
         ],
-        "rp": -8.2
+        "rp": 20.3
       },
       "rest": {
-        "w": 67,
-        "n": 166,
-        "kd": 0.9,
+        "w": 87,
+        "n": 207,
+        "kd": 0.85,
         "esr": [
-          64,
-          111
+          79,
+          143
         ],
-        "rp": -0.1
+        "rp": 0.6
       }
     }
   },
   "mapOps": {
-    "rounds": 975,
-    "skip": 15,
+    "rounds": 1213,
+    "skip": 17,
     "maps": {
       "Bank": {
         "d": {
@@ -4127,23 +4098,23 @@
             6,
             8
           ],
+          "Doc": [
+            6,
+            2,
+            1,
+            4
+          ],
           "Skopós": [
             4,
             1,
             5,
             3
           ],
-          "Doc": [
-            2,
-            0,
-            0,
-            2
-          ],
           "Tachanka": [
-            2,
-            2,
+            4,
+            4,
             3,
-            1
+            2
           ],
           "Kaid": [
             1,
@@ -4162,13 +4133,19 @@
             0,
             2,
             1
+          ],
+          "Solis": [
+            1,
+            1,
+            0,
+            1
           ]
         },
         "a": {
           "Lion": [
-            6,
-            2,
-            5,
+            9,
+            4,
+            9,
             4
           ],
           "Blackbeard": [
@@ -4177,16 +4154,16 @@
             2,
             1
           ],
+          "Dokkaebi": [
+            3,
+            0,
+            0,
+            3
+          ],
           "Ying": [
             3,
             1,
             1,
-            2
-          ],
-          "Dokkaebi": [
-            2,
-            0,
-            0,
             2
           ],
           "Rauora": [
@@ -4206,40 +4183,52 @@
             0,
             0,
             1
+          ],
+          "Deimos": [
+            1,
+            0,
+            1,
+            1
           ]
         }
       },
       "Border": {
         "d": {
+          "Solis": [
+            15,
+            8,
+            10,
+            11
+          ],
+          "Wamai": [
+            10,
+            3,
+            6,
+            9
+          ],
           "Doc": [
             8,
             3,
             5,
             5
           ],
-          "Wamai": [
-            7,
-            1,
+          "Tachanka": [
+            5,
+            2,
+            8,
+            4
+          ],
+          "Azami": [
             4,
-            7
+            3,
+            1,
+            2
           ],
           "Mute": [
             4,
             2,
             3,
             4
-          ],
-          "Solis": [
-            4,
-            1,
-            1,
-            4
-          ],
-          "Azami": [
-            3,
-            3,
-            1,
-            1
           ],
           "Echo": [
             3,
@@ -4252,6 +4241,12 @@
             0,
             1,
             2
+          ],
+          "Fenrir": [
+            1,
+            1,
+            1,
+            1
           ],
           "Jäger": [
             1,
@@ -4277,6 +4272,12 @@
             0,
             0
           ],
+          "Rook": [
+            1,
+            1,
+            1,
+            0
+          ],
           "Skopós": [
             1,
             0,
@@ -4289,12 +4290,6 @@
             0,
             1
           ],
-          "Tachanka": [
-            1,
-            1,
-            0,
-            0
-          ],
           "Vigil": [
             1,
             0,
@@ -4304,28 +4299,34 @@
         },
         "a": {
           "Osa": [
-            13,
-            8,
-            7,
-            7
+            24,
+            17,
+            15,
+            11
           ],
           "Deimos": [
-            7,
+            11,
+            8,
             4,
-            4,
-            5
+            7
           ],
           "Rauora": [
-            4,
+            5,
+            2,
+            3,
+            3
+          ],
+          "Thermite": [
+            5,
+            1,
+            1,
+            4
+          ],
+          "Ace": [
+            2,
             2,
             1,
             2
-          ],
-          "Thermite": [
-            3,
-            0,
-            0,
-            3
           ],
           "Ying": [
             2,
@@ -4351,6 +4352,12 @@
             0,
             1
           ],
+          "Hibana": [
+            1,
+            1,
+            3,
+            0
+          ],
           "Zero": [
             1,
             0,
@@ -4362,10 +4369,16 @@
       "Calypso Casino": {
         "d": {
           "Mute": [
-            13,
+            17,
+            9,
+            7,
+            13
+          ],
+          "Doc": [
+            8,
             7,
             6,
-            10
+            2
           ],
           "Clash": [
             7,
@@ -4379,17 +4392,17 @@
             5,
             1
           ],
+          "Tachanka": [
+            2,
+            2,
+            0,
+            2
+          ],
           "Wamai": [
             2,
             2,
             2,
             1
-          ],
-          "Doc": [
-            1,
-            1,
-            0,
-            0
           ],
           "Melusi": [
             1,
@@ -4402,26 +4415,20 @@
             1,
             2,
             0
-          ],
-          "Tachanka": [
-            1,
-            1,
-            0,
-            1
           ]
         },
         "a": {
-          "Thatcher": [
-            7,
-            5,
-            4,
-            3
-          ],
           "Deimos": [
+            11,
+            4,
+            4,
+            10
+          ],
+          "Thatcher": [
+            11,
+            8,
             6,
-            2,
-            2,
-            6
+            5
           ],
           "Rauora": [
             3,
@@ -4436,9 +4443,15 @@
             3
           ],
           "Finka": [
+            2,
             1,
             0,
+            2
+          ],
+          "Brava": [
+            1,
             0,
+            1,
             1
           ],
           "Kali": [
@@ -4476,16 +4489,28 @@
             10
           ],
           "Doc": [
-            5,
+            7,
             2,
-            2,
-            4
+            3,
+            6
           ],
           "Mute": [
             5,
             3,
             1,
             3
+          ],
+          "Solis": [
+            5,
+            3,
+            4,
+            3
+          ],
+          "Tachanka": [
+            2,
+            1,
+            1,
+            1
           ],
           "Bandit": [
             1,
@@ -4497,6 +4522,18 @@
             1,
             0,
             1,
+            0
+          ],
+          "Fenrir": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "Melusi": [
+            1,
+            1,
+            3,
             0
           ],
           "Pulse": [
@@ -4512,18 +4549,6 @@
             1
           ],
           "Skopós": [
-            1,
-            1,
-            1,
-            0
-          ],
-          "Solis": [
-            1,
-            1,
-            1,
-            0
-          ],
-          "Tachanka": [
             1,
             1,
             1,
@@ -4550,28 +4575,34 @@
             10
           ],
           "Rauora": [
-            8,
-            4,
-            8,
+            9,
+            5,
+            9,
             3
           ],
           "Nomad": [
-            5,
+            6,
             3,
             6,
-            2
+            3
           ],
           "Deimos": [
+            5,
+            3,
+            3,
+            3
+          ],
+          "Kali": [
+            3,
+            1,
+            0,
+            3
+          ],
+          "Solid Snake": [
             3,
             2,
             1,
             2
-          ],
-          "Solid Snake": [
-            2,
-            2,
-            1,
-            1
           ],
           "Thatcher": [
             2,
@@ -4591,10 +4622,22 @@
             1,
             1
           ],
+          "Brava": [
+            1,
+            1,
+            0,
+            1
+          ],
           "Capitão": [
             1,
             0,
             1,
+            1
+          ],
+          "Dokkaebi": [
+            1,
+            0,
+            0,
             1
           ],
           "Ying": [
@@ -5010,22 +5053,22 @@
             5
           ],
           "Doc": [
-            3,
-            0,
+            5,
             1,
-            3
+            1,
+            4
+          ],
+          "Kaid": [
+            3,
+            3,
+            3,
+            2
           ],
           "Tubarão": [
             3,
             1,
             4,
             2
-          ],
-          "Kaid": [
-            2,
-            2,
-            3,
-            1
           ],
           "Clash": [
             1,
@@ -5054,22 +5097,22 @@
         },
         "a": {
           "Deimos": [
-            17,
-            11,
+            19,
+            13,
             12,
             11
+          ],
+          "Ying": [
+            6,
+            2,
+            3,
+            3
           ],
           "Nomad": [
             5,
             2,
             1,
             3
-          ],
-          "Ying": [
-            5,
-            2,
-            3,
-            2
           ],
           "Dokkaebi": [
             4,
@@ -5118,8 +5161,8 @@
       "Kafe Dostoyevsky": {
         "d": {
           "Doc": [
-            7,
-            3,
+            8,
+            4,
             7,
             4
           ],
@@ -5165,10 +5208,22 @@
             0,
             1
           ],
+          "Fenrir": [
+            1,
+            1,
+            0,
+            0
+          ],
           "Skopós": [
             1,
             1,
             0,
+            1
+          ],
+          "Solis": [
+            1,
+            1,
+            1,
             1
           ],
           "Vigil": [
@@ -5209,6 +5264,12 @@
             0,
             1
           ],
+          "Osa": [
+            1,
+            1,
+            1,
+            0
+          ],
           "Thatcher": [
             1,
             1,
@@ -5231,22 +5292,40 @@
       },
       "Kanal": {
         "d": {
+          "Doc": [
+            9,
+            5,
+            9,
+            4
+          ],
+          "Solis": [
+            6,
+            3,
+            3,
+            5
+          ],
           "Wamai": [
             6,
             4,
             0,
             3
           ],
-          "Doc": [
-            4,
-            1,
-            4,
-            3
-          ],
           "Mute": [
+            5,
+            2,
+            2,
+            4
+          ],
+          "Fenrir": [
             3,
             1,
-            0,
+            1,
+            3
+          ],
+          "Melusi": [
+            3,
+            1,
+            1,
             3
           ],
           "Kaid": [
@@ -5255,29 +5334,11 @@
             0,
             2
           ],
-          "Fenrir": [
-            1,
-            1,
-            1,
-            1
-          ],
-          "Melusi": [
-            1,
-            1,
-            0,
-            1
-          ],
           "Rook": [
             1,
             1,
             1,
             0
-          ],
-          "Solis": [
-            1,
-            0,
-            1,
-            1
           ],
           "Valkyrie": [
             1,
@@ -5288,10 +5349,22 @@
         },
         "a": {
           "Deimos": [
+            13,
+            7,
+            9,
+            9
+          ],
+          "Thatcher": [
             5,
             2,
-            1,
-            4
+            4,
+            1
+          ],
+          "Twitch": [
+            5,
+            3,
+            3,
+            2
           ],
           "Capitão": [
             4,
@@ -5299,17 +5372,17 @@
             1,
             2
           ],
-          "Thatcher": [
+          "Thermite": [
             4,
             2,
-            4,
-            0
+            0,
+            3
           ],
-          "Twitch": [
-            4,
+          "Dokkaebi": [
             2,
-            3,
-            2
+            2,
+            1,
+            0
           ],
           "Blitz": [
             1,
@@ -5317,19 +5390,7 @@
             0,
             0
           ],
-          "Dokkaebi": [
-            1,
-            1,
-            1,
-            0
-          ],
           "Nomad": [
-            1,
-            0,
-            0,
-            1
-          ],
-          "Thermite": [
             1,
             0,
             0,
@@ -5340,34 +5401,34 @@
       "Lair": {
         "d": {
           "Wamai": [
+            7,
+            4,
+            9,
+            5
+          ],
+          "Doc": [
             6,
+            1,
             3,
-            8,
             5
           ],
           "Mute": [
-            4,
+            6,
             3,
             4,
-            3
+            5
           ],
-          "Doc": [
+          "Bandit": [
             3,
-            0,
+            2,
             1,
-            3
+            1
           ],
           "Tubarão": [
             3,
             0,
             1,
             3
-          ],
-          "Bandit": [
-            2,
-            1,
-            0,
-            1
           ],
           "Rook": [
             2,
@@ -5392,32 +5453,44 @@
             1,
             0,
             0
+          ],
+          "Vigil": [
+            1,
+            0,
+            0,
+            1
           ]
         },
         "a": {
           "Deimos": [
-            6,
-            4,
-            3,
+            8,
+            5,
+            7,
             5
           ],
           "Thatcher": [
-            6,
+            8,
             3,
-            2,
-            3
-          ],
-          "Ying": [
             5,
-            0,
-            4,
             5
           ],
+          "Ying": [
+            8,
+            0,
+            6,
+            7
+          ],
           "Thermite": [
-            3,
-            1,
-            3,
+            4,
+            2,
+            4,
             1
+          ],
+          "Twitch": [
+            2,
+            1,
+            0,
+            2
           ],
           "Iana": [
             1,
@@ -5437,43 +5510,49 @@
             0,
             1
           ],
+          "Nomad": [
+            1,
+            1,
+            1,
+            0
+          ],
           "Rauora": [
             1,
             0,
             1,
             1
           ],
-          "Twitch": [
-            1,
+          "Solid Snake": [
             1,
             0,
+            1,
             1
           ]
         }
       },
       "Nighthaven Labs": {
         "d": {
+          "Doc": [
+            11,
+            8,
+            10,
+            8
+          ],
+          "Mute": [
+            6,
+            2,
+            1,
+            6
+          ],
           "Wamai": [
             6,
             4,
             2,
             5
           ],
-          "Mute": [
-            5,
-            2,
-            1,
-            5
-          ],
-          "Doc": [
-            4,
-            3,
-            3,
-            4
-          ],
           "Clash": [
-            3,
-            1,
+            4,
+            2,
             0,
             3
           ],
@@ -5483,7 +5562,25 @@
             2,
             2
           ],
+          "Fenrir": [
+            1,
+            1,
+            0,
+            1
+          ],
           "Noor": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "Solis": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "Thorn": [
             1,
             0,
             0,
@@ -5491,23 +5588,29 @@
           ]
         },
         "a": {
+          "Deimos": [
+            8,
+            4,
+            2,
+            5
+          ],
           "Rauora": [
             7,
             4,
             5,
             5
           ],
-          "Deimos": [
-            4,
-            2,
-            1,
-            3
-          ],
           "Thermite": [
-            4,
+            5,
             2,
             3,
-            3
+            4
+          ],
+          "Ying": [
+            3,
+            2,
+            3,
+            1
           ],
           "Dokkaebi": [
             2,
@@ -5533,12 +5636,6 @@
             0,
             1
           ],
-          "Ying": [
-            1,
-            1,
-            0,
-            0
-          ],
           "Zero": [
             1,
             1,
@@ -5549,35 +5646,41 @@
       },
       "Oregon": {
         "d": {
+          "Doc": [
+            14,
+            8,
+            16,
+            8
+          ],
           "Wamai": [
-            7,
-            2,
+            10,
             3,
-            6
+            3,
+            9
           ],
           "Mute": [
-            6,
-            2,
+            7,
+            3,
             4,
-            6
+            7
           ],
-          "Doc": [
+          "Solis": [
+            5,
             4,
-            1,
             2,
-            3
+            4
+          ],
+          "Kaid": [
+            3,
+            2,
+            1,
+            1
           ],
           "Bandit": [
             1,
             0,
             0,
             1
-          ],
-          "Kaid": [
-            1,
-            1,
-            0,
-            0
           ],
           "Lesion": [
             1,
@@ -5593,15 +5696,21 @@
           ]
         },
         "a": {
+          "Kali": [
+            13,
+            9,
+            7,
+            5
+          ],
+          "Deimos": [
+            6,
+            1,
+            1,
+            6
+          ],
           "Blackbeard": [
             4,
             3,
-            0,
-            3
-          ],
-          "Deimos": [
-            3,
-            1,
             0,
             3
           ],
@@ -5629,6 +5738,12 @@
             2,
             1
           ],
+          "Dokkaebi": [
+            1,
+            0,
+            0,
+            1
+          ],
           "Montagne": [
             1,
             0,
@@ -5646,15 +5761,27 @@
       "Outback": {
         "d": {
           "Mute": [
+            7,
+            4,
             3,
-            2,
-            0,
-            3
+            7
           ],
           "Doc": [
+            6,
+            3,
+            3,
+            4
+          ],
+          "Wamai": [
+            5,
+            4,
+            2,
+            3
+          ],
+          "Caveira": [
             2,
             0,
-            0,
+            2,
             2
           ],
           "Solis": [
@@ -5663,22 +5790,16 @@
             0,
             2
           ],
-          "Wamai": [
-            2,
-            2,
-            1,
-            0
-          ],
           "Bandit": [
             1,
             1,
             1,
             0
           ],
-          "Caveira": [
+          "Fenrir": [
             1,
             0,
-            2,
+            0,
             1
           ],
           "Rook": [
@@ -5690,10 +5811,22 @@
         },
         "a": {
           "Rauora": [
+            9,
+            5,
+            7,
+            4
+          ],
+          "Deimos": [
+            5,
+            3,
+            2,
+            3
+          ],
+          "Twitch": [
             4,
-            1,
-            4,
-            2
+            2,
+            0,
+            1
           ],
           "Thermite": [
             2,
@@ -5701,11 +5834,11 @@
             1,
             0
           ],
-          "Deimos": [
+          "Brava": [
             1,
             0,
             0,
-            1
+            0
           ],
           "Nomad": [
             1,
@@ -5718,12 +5851,6 @@
             0,
             0,
             1
-          ],
-          "Twitch": [
-            1,
-            1,
-            0,
-            0
           ]
         }
       },
