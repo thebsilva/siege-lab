@@ -1,157 +1,227 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-18",
   "season": "Y11S4",
   "seasonOrder": 44,
   "seasonLabel": "Vital Signal",
-  "basis": "só Y11S4 (em andamento, até 14/12), ranqueada Flex",
+  "basis": "só Y11S4 (em andamento, até 18/12), ranqueada Flex",
   "kpis": {
-    "matches": 21,
-    "wins": 9,
-    "losses": 12,
-    "winRate": 42.9,
-    "kd": 1.27,
+    "matches": 25,
+    "wins": 11,
+    "losses": 14,
+    "winRate": 44.0,
+    "kd": 1.36,
     "peakRP": 3720,
-    "latestRP": 3522
+    "latestRP": 3516
   },
   "operatorsDef": [
     {
-      "name": "Thunderbird",
-      "wr": 83,
-      "kd": 2.5,
-      "rounds": 6,
-      "tag": "",
-      "small": true
+      "name": "Thorn",
+      "wr": 50,
+      "kd": 1.75,
+      "rounds": 10,
+      "tag": "main · 10 rds"
     },
     {
       "name": "Bandit",
-      "wr": 57,
-      "kd": 0.67,
-      "rounds": 7,
-      "tag": "main · 7 rds",
-      "small": true
-    },
-    {
-      "name": "Lesion",
-      "wr": 33,
-      "kd": 1.0,
-      "rounds": 6,
-      "tag": "",
-      "small": true
+      "wr": 56,
+      "kd": 0.62,
+      "rounds": 9,
+      "tag": ""
     }
   ],
   "operatorsAtk": [
     {
       "name": "Ash",
       "wr": 65,
-      "kd": 1.42,
-      "rounds": 17,
-      "tag": "main · 17 rds",
+      "kd": 2.08,
+      "rounds": 20,
+      "tag": "main · 20 rds",
       "star": true
     },
     {
       "name": "Nomad",
-      "wr": 62,
-      "kd": 2.25,
-      "rounds": 8,
+      "wr": 60,
+      "kd": 2.2,
+      "rounds": 10,
       "tag": ""
     },
     {
       "name": "Zofia",
-      "wr": 60,
-      "kd": 2.0,
-      "rounds": 10,
+      "wr": 55,
+      "kd": 1.71,
+      "rounds": 11,
       "tag": ""
     }
   ],
   "operatorsCut": [
     {
-      "name": "Thorn",
-      "wr": 44,
-      "kd": 1.62,
-      "rounds": 9,
-      "tag": "9 rds"
+      "name": "Gridlock",
+      "wr": 38,
+      "kd": 0.43,
+      "rounds": 8,
+      "tag": "8 rds"
     }
   ],
   "opsAll": [
     {
       "n": "Ash",
       "s": "a",
-      "r": 17,
-      "w": 11,
-      "k": 17,
+      "r": 20,
+      "w": 13,
+      "k": 25,
       "d": 12,
       "a": 4,
-      "hs": 8,
-      "fb": 5,
+      "hs": 14,
+      "fb": 6,
       "fd": 2,
       "cw": 0,
-      "cl": 0,
-      "m": 9,
-      "mw": 4
+      "cl": 1,
+      "m": 11,
+      "mw": 5
     },
     {
       "n": "Zofia",
       "s": "a",
-      "r": 10,
+      "r": 11,
       "w": 6,
       "k": 12,
-      "d": 6,
+      "d": 7,
       "a": 2,
       "hs": 1,
       "fb": 2,
       "fd": 0,
       "cw": 0,
-      "cl": 2,
-      "m": 7,
+      "cl": 3,
+      "m": 8,
       "mw": 4
+    },
+    {
+      "n": "Nomad",
+      "s": "a",
+      "r": 10,
+      "w": 6,
+      "k": 11,
+      "d": 5,
+      "a": 4,
+      "hs": 4,
+      "fb": 1,
+      "fd": 0,
+      "cw": 1,
+      "cl": 1,
+      "m": 8,
+      "mw": 3
     },
     {
       "n": "Thorn",
       "s": "d",
-      "r": 9,
-      "w": 4,
-      "k": 13,
+      "r": 10,
+      "w": 5,
+      "k": 14,
       "d": 8,
-      "a": 0,
+      "a": 1,
       "hs": 8,
       "fb": 1,
       "fd": 1,
       "cw": 0,
       "cl": 2,
-      "m": 8,
-      "mw": 3
-    },
-    {
-      "n": "Nomad",
-      "s": "a",
-      "r": 8,
-      "w": 5,
-      "k": 9,
-      "d": 4,
-      "a": 4,
-      "hs": 3,
-      "fb": 1,
-      "fd": 0,
-      "cw": 1,
-      "cl": 0,
-      "m": 6,
+      "m": 9,
       "mw": 3
     },
     {
       "n": "Bandit",
       "s": "d",
+      "r": 9,
+      "w": 5,
+      "k": 5,
+      "d": 8,
+      "a": 3,
+      "hs": 2,
+      "fb": 1,
+      "fd": 0,
+      "cw": 0,
+      "cl": 1,
+      "m": 9,
+      "mw": 6
+    },
+    {
+      "n": "Gridlock",
+      "s": "a",
+      "r": 8,
+      "w": 3,
+      "k": 3,
+      "d": 7,
+      "a": 1,
+      "hs": 2,
+      "fb": 0,
+      "fd": 3,
+      "cw": 0,
+      "cl": 2,
+      "m": 6,
+      "mw": 0
+    },
+    {
+      "n": "Lesion",
+      "s": "d",
       "r": 7,
-      "w": 4,
-      "k": 4,
-      "d": 6,
-      "a": 2,
+      "w": 2,
+      "k": 5,
+      "d": 5,
+      "a": 0,
       "hs": 1,
       "fb": 0,
       "fd": 0,
       "cw": 0,
-      "cl": 1,
+      "cl": 0,
       "m": 7,
-      "mw": 6
+      "mw": 1
+    },
+    {
+      "n": "Goyo",
+      "s": "d",
+      "r": 7,
+      "w": 2,
+      "k": 6,
+      "d": 6,
+      "a": 2,
+      "hs": 4,
+      "fb": 0,
+      "fd": 1,
+      "cw": 0,
+      "cl": 2,
+      "m": 6,
+      "mw": 0
+    },
+    {
+      "n": "Ela",
+      "s": "d",
+      "r": 6,
+      "w": 3,
+      "k": 5,
+      "d": 5,
+      "a": 2,
+      "hs": 3,
+      "fb": 0,
+      "fd": 1,
+      "cw": 0,
+      "cl": 1,
+      "m": 6,
+      "mw": 1
+    },
+    {
+      "n": "Twitch",
+      "s": "a",
+      "r": 6,
+      "w": 0,
+      "k": 7,
+      "d": 5,
+      "a": 1,
+      "hs": 3,
+      "fb": 1,
+      "fd": 0,
+      "cw": 0,
+      "cl": 1,
+      "m": 6,
+      "mw": 3
     },
     {
       "n": "Thunderbird",
@@ -170,68 +240,20 @@
       "mw": 3
     },
     {
-      "n": "Lesion",
+      "n": "Mute",
       "s": "d",
-      "r": 6,
-      "w": 2,
-      "k": 4,
-      "d": 4,
-      "a": 0,
-      "hs": 1,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 6,
-      "mw": 1
-    },
-    {
-      "n": "Gridlock",
-      "s": "a",
-      "r": 6,
-      "w": 2,
-      "k": 2,
-      "d": 6,
-      "a": 0,
-      "hs": 1,
-      "fb": 0,
-      "fd": 3,
-      "cw": 0,
-      "cl": 1,
-      "m": 5,
-      "mw": 0
-    },
-    {
-      "n": "Twitch",
-      "s": "a",
       "r": 5,
-      "w": 0,
-      "k": 5,
+      "w": 2,
+      "k": 7,
       "d": 5,
       "a": 1,
       "hs": 3,
-      "fb": 1,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 5,
-      "mw": 2
-    },
-    {
-      "n": "Goyo",
-      "s": "d",
-      "r": 5,
-      "w": 2,
-      "k": 3,
-      "d": 4,
-      "a": 2,
-      "hs": 2,
-      "fb": 0,
+      "fb": 2,
       "fd": 0,
       "cw": 0,
       "cl": 1,
-      "m": 4,
-      "mw": 0
+      "m": 5,
+      "mw": 2
     },
     {
       "n": "IQ",
@@ -250,36 +272,52 @@
       "mw": 2
     },
     {
-      "n": "Ela",
+      "n": "Jackal",
+      "s": "a",
+      "r": 5,
+      "w": 3,
+      "k": 2,
+      "d": 4,
+      "a": 2,
+      "hs": 1,
+      "fb": 1,
+      "fd": 1,
+      "cw": 0,
+      "cl": 0,
+      "m": 3,
+      "mw": 1
+    },
+    {
+      "n": "Melusi",
+      "s": "d",
+      "r": 4,
+      "w": 3,
+      "k": 2,
+      "d": 2,
+      "a": 4,
+      "hs": 0,
+      "fb": 0,
+      "fd": 0,
+      "cw": 0,
+      "cl": 0,
+      "m": 3,
+      "mw": 3
+    },
+    {
+      "n": "Wamai",
       "s": "d",
       "r": 4,
       "w": 2,
       "k": 2,
-      "d": 4,
-      "a": 1,
-      "hs": 1,
+      "d": 3,
+      "a": 0,
+      "hs": 2,
       "fb": 0,
       "fd": 1,
       "cw": 0,
       "cl": 0,
       "m": 4,
-      "mw": 1
-    },
-    {
-      "n": "Mute",
-      "s": "d",
-      "r": 4,
-      "w": 1,
-      "k": 7,
-      "d": 4,
-      "a": 1,
-      "hs": 3,
-      "fb": 2,
-      "fd": 0,
-      "cw": 0,
-      "cl": 1,
-      "m": 4,
-      "mw": 1
+      "mw": 2
     },
     {
       "n": "Hibana",
@@ -314,52 +352,52 @@
       "mw": 0
     },
     {
-      "n": "Jackal",
+      "n": "Ram",
       "s": "a",
-      "r": 3,
-      "w": 1,
-      "k": 1,
-      "d": 2,
-      "a": 1,
-      "hs": 1,
-      "fb": 1,
-      "fd": 1,
-      "cw": 0,
-      "cl": 0,
-      "m": 2,
-      "mw": 0
-    },
-    {
-      "n": "Wamai",
-      "s": "d",
-      "r": 3,
+      "r": 2,
       "w": 2,
-      "k": 2,
-      "d": 2,
+      "k": 3,
+      "d": 0,
       "a": 0,
       "hs": 2,
       "fb": 0,
       "fd": 0,
       "cw": 0,
       "cl": 0,
-      "m": 3,
+      "m": 2,
+      "mw": 2
+    },
+    {
+      "n": "Smoke",
+      "s": "d",
+      "r": 2,
+      "w": 1,
+      "k": 0,
+      "d": 2,
+      "a": 1,
+      "hs": 0,
+      "fb": 0,
+      "fd": 0,
+      "cw": 0,
+      "cl": 0,
+      "m": 2,
       "mw": 1
     },
     {
-      "n": "Doc",
+      "n": "Warden",
       "s": "d",
       "r": 2,
       "w": 1,
       "k": 3,
       "d": 1,
       "a": 0,
-      "hs": 3,
+      "hs": 2,
       "fb": 0,
       "fd": 0,
-      "cw": 0,
+      "cw": 1,
       "cl": 0,
       "m": 2,
-      "mw": 0
+      "mw": 1
     },
     {
       "n": "Striker",
@@ -374,6 +412,22 @@
       "fd": 0,
       "cw": 0,
       "cl": 0,
+      "m": 2,
+      "mw": 0
+    },
+    {
+      "n": "Valkyrie",
+      "s": "d",
+      "r": 2,
+      "w": 0,
+      "k": 1,
+      "d": 2,
+      "a": 0,
+      "hs": 1,
+      "fb": 0,
+      "fd": 0,
+      "cw": 0,
+      "cl": 1,
       "m": 2,
       "mw": 0
     },
@@ -394,51 +448,83 @@
       "mw": 1
     },
     {
-      "n": "Warden",
+      "n": "Doc",
       "s": "d",
       "r": 2,
       "w": 1,
       "k": 3,
       "d": 1,
       "a": 0,
-      "hs": 2,
-      "fb": 0,
-      "fd": 0,
-      "cw": 1,
-      "cl": 0,
-      "m": 2,
-      "mw": 1
-    },
-    {
-      "n": "Ram",
-      "s": "a",
-      "r": 2,
-      "w": 2,
-      "k": 3,
-      "d": 0,
-      "a": 0,
-      "hs": 2,
+      "hs": 3,
       "fb": 0,
       "fd": 0,
       "cw": 0,
       "cl": 0,
       "m": 2,
-      "mw": 2
+      "mw": 0
     },
     {
-      "n": "Valkyrie",
-      "s": "d",
+      "n": "Thermite",
+      "s": "a",
       "r": 2,
-      "w": 0,
-      "k": 1,
-      "d": 2,
+      "w": 1,
+      "k": 5,
+      "d": 1,
       "a": 0,
-      "hs": 1,
+      "hs": 4,
+      "fb": 1,
+      "fd": 0,
+      "cw": 0,
+      "cl": 1,
+      "m": 1,
+      "mw": 0
+    },
+    {
+      "n": "Frost",
+      "s": "d",
+      "r": 1,
+      "w": 0,
+      "k": 0,
+      "d": 1,
+      "a": 0,
+      "hs": 0,
+      "fb": 0,
+      "fd": 0,
+      "cw": 0,
+      "cl": 0,
+      "m": 1,
+      "mw": 0
+    },
+    {
+      "n": "Solis",
+      "s": "d",
+      "r": 1,
+      "w": 1,
+      "k": 0,
+      "d": 1,
+      "a": 0,
+      "hs": 0,
+      "fb": 0,
+      "fd": 0,
+      "cw": 0,
+      "cl": 0,
+      "m": 1,
+      "mw": 1
+    },
+    {
+      "n": "Aruni",
+      "s": "d",
+      "r": 1,
+      "w": 0,
+      "k": 2,
+      "d": 1,
+      "a": 1,
+      "hs": 2,
       "fb": 0,
       "fd": 0,
       "cw": 0,
       "cl": 1,
-      "m": 2,
+      "m": 1,
       "mw": 0
     },
     {
@@ -490,6 +576,22 @@
       "mw": 0
     },
     {
+      "n": "Azami",
+      "s": "d",
+      "r": 1,
+      "w": 0,
+      "k": 0,
+      "d": 1,
+      "a": 1,
+      "hs": 0,
+      "fb": 0,
+      "fd": 0,
+      "cw": 0,
+      "cl": 0,
+      "m": 1,
+      "mw": 0
+    },
+    {
       "n": "Dokkaebi",
       "s": "a",
       "r": 1,
@@ -506,78 +608,14 @@
       "mw": 0
     },
     {
-      "n": "Melusi",
-      "s": "d",
+      "n": "Ace",
+      "s": "a",
       "r": 1,
       "w": 1,
-      "k": 0,
+      "k": 3,
       "d": 0,
-      "a": 1,
-      "hs": 0,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 1,
-      "mw": 1
-    },
-    {
-      "n": "Smoke",
-      "s": "d",
-      "r": 1,
-      "w": 0,
-      "k": 0,
-      "d": 1,
       "a": 0,
-      "hs": 0,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 1,
-      "mw": 1
-    },
-    {
-      "n": "Frost",
-      "s": "d",
-      "r": 1,
-      "w": 0,
-      "k": 0,
-      "d": 1,
-      "a": 0,
-      "hs": 0,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 0,
-      "m": 1,
-      "mw": 0
-    },
-    {
-      "n": "Aruni",
-      "s": "d",
-      "r": 1,
-      "w": 0,
-      "k": 2,
-      "d": 1,
-      "a": 1,
       "hs": 2,
-      "fb": 0,
-      "fd": 0,
-      "cw": 0,
-      "cl": 1,
-      "m": 1,
-      "mw": 0
-    },
-    {
-      "n": "Azami",
-      "s": "d",
-      "r": 1,
-      "w": 0,
-      "k": 0,
-      "d": 1,
-      "a": 1,
-      "hs": 0,
       "fb": 0,
       "fd": 0,
       "cw": 0,
@@ -594,15 +632,6 @@
       "kd": 1.5,
       "atkWR": 100.0,
       "defWR": 100.0,
-      "def": [
-        {
-          "name": "Thunderbird",
-          "wr": 100,
-          "rounds": 1,
-          "kd": 1.0,
-          "small": true
-        }
-      ],
       "atk": [
         {
           "name": "Ash",
@@ -627,6 +656,13 @@
           "rounds": 1,
           "kd": 1.0,
           "small": true
+        },
+        {
+          "name": "Ela",
+          "wr": 100,
+          "rounds": 1,
+          "kd": 1.0,
+          "small": true
         }
       ],
       "atk": [
@@ -640,6 +676,23 @@
       ]
     },
     {
+      "name": "Bank",
+      "matches": 1,
+      "seasonWR": 100.0,
+      "kd": 3.5,
+      "atkWR": 100.0,
+      "defWR": 66.7,
+      "atk": [
+        {
+          "name": "Ash",
+          "wr": 100,
+          "rounds": 2,
+          "kd": 6.0,
+          "small": true
+        }
+      ]
+    },
+    {
       "name": "Coastline",
       "matches": 3,
       "seasonWR": 66.7,
@@ -647,13 +700,6 @@
       "atkWR": 80.0,
       "defWR": 40.0,
       "def": [
-        {
-          "name": "Thunderbird",
-          "wr": 50,
-          "rounds": 2,
-          "kd": 2.5,
-          "small": true
-        },
         {
           "name": "Lesion",
           "wr": 50,
@@ -671,6 +717,13 @@
         {
           "name": "Bandit",
           "wr": 0,
+          "rounds": 1,
+          "kd": 0.0,
+          "small": true
+        },
+        {
+          "name": "Goyo",
+          "wr": 100,
           "rounds": 1,
           "kd": 0.0,
           "small": true
@@ -694,6 +747,79 @@
         {
           "name": "Twitch",
           "wr": 0,
+          "rounds": 1,
+          "kd": 0.0,
+          "small": true
+        }
+      ]
+    },
+    {
+      "name": "Oregon",
+      "matches": 2,
+      "seasonWR": 50.0,
+      "kd": 0.55,
+      "atkWR": 33.3,
+      "defWR": 66.7,
+      "def": [
+        {
+          "name": "Ela",
+          "wr": 100,
+          "rounds": 1,
+          "kd": 0.0,
+          "small": true
+        }
+      ],
+      "atk": [
+        {
+          "name": "Twitch",
+          "wr": 0,
+          "rounds": 2,
+          "kd": 3.0,
+          "small": true
+        },
+        {
+          "name": "Gridlock",
+          "wr": 0,
+          "rounds": 1,
+          "kd": 0.0,
+          "small": true
+        }
+      ]
+    },
+    {
+      "name": "Border",
+      "matches": 2,
+      "seasonWR": 50.0,
+      "kd": 1.29,
+      "atkWR": 75.0,
+      "defWR": 25.0,
+      "def": [
+        {
+          "name": "Thorn",
+          "wr": 0,
+          "rounds": 1,
+          "kd": 4.0,
+          "small": true
+        },
+        {
+          "name": "Bandit",
+          "wr": 100,
+          "rounds": 1,
+          "kd": 1.0,
+          "small": true
+        }
+      ],
+      "atk": [
+        {
+          "name": "Nomad",
+          "wr": 67,
+          "rounds": 3,
+          "kd": 2.0,
+          "small": true
+        },
+        {
+          "name": "Zofia",
+          "wr": 100,
           "rounds": 1,
           "kd": 0.0,
           "small": true
@@ -741,18 +867,18 @@
       ]
     },
     {
-      "name": "Border",
-      "matches": 2,
-      "seasonWR": 50.0,
-      "kd": 1.29,
-      "atkWR": 75.0,
-      "defWR": 25.0,
+      "name": "Kafe Dostoyevsky",
+      "matches": 3,
+      "seasonWR": 33.3,
+      "kd": 1.73,
+      "atkWR": 45.5,
+      "defWR": 54.5,
       "def": [
         {
           "name": "Thorn",
           "wr": 0,
           "rounds": 1,
-          "kd": 4.0,
+          "kd": 2.0,
           "small": true
         },
         {
@@ -761,18 +887,46 @@
           "rounds": 1,
           "kd": 1.0,
           "small": true
+        },
+        {
+          "name": "Lesion",
+          "wr": 0,
+          "rounds": 1,
+          "kd": 0.0,
+          "small": true
+        },
+        {
+          "name": "Goyo",
+          "wr": 0,
+          "rounds": 1,
+          "kd": 0.0,
+          "small": true
         }
       ],
       "atk": [
         {
-          "name": "Nomad",
+          "name": "Ash",
           "wr": 67,
           "rounds": 3,
-          "kd": 2.0,
+          "kd": 5.0,
           "small": true
         },
         {
           "name": "Zofia",
+          "wr": 67,
+          "rounds": 3,
+          "kd": 5.0,
+          "small": true
+        },
+        {
+          "name": "Twitch",
+          "wr": 0,
+          "rounds": 3,
+          "kd": 1.33,
+          "small": true
+        },
+        {
+          "name": "Gridlock",
           "wr": 100,
           "rounds": 1,
           "kd": 0.0,
@@ -793,6 +947,13 @@
           "wr": 0,
           "rounds": 2,
           "kd": 1.0,
+          "small": true
+        },
+        {
+          "name": "Ela",
+          "wr": 0,
+          "rounds": 2,
+          "kd": 0.5,
           "small": true
         },
         {
@@ -830,74 +991,6 @@
           "wr": 0,
           "rounds": 1,
           "kd": 1.0,
-          "small": true
-        }
-      ]
-    },
-    {
-      "name": "Kafe Dostoyevsky",
-      "matches": 3,
-      "seasonWR": 33.3,
-      "kd": 1.73,
-      "atkWR": 45.5,
-      "defWR": 54.5,
-      "def": [
-        {
-          "name": "Thunderbird",
-          "wr": 100,
-          "rounds": 2,
-          "kd": 4.0,
-          "small": true
-        },
-        {
-          "name": "Thorn",
-          "wr": 0,
-          "rounds": 1,
-          "kd": 2.0,
-          "small": true
-        },
-        {
-          "name": "Bandit",
-          "wr": 100,
-          "rounds": 1,
-          "kd": 1.0,
-          "small": true
-        },
-        {
-          "name": "Lesion",
-          "wr": 0,
-          "rounds": 1,
-          "kd": 0.0,
-          "small": true
-        }
-      ],
-      "atk": [
-        {
-          "name": "Ash",
-          "wr": 67,
-          "rounds": 3,
-          "kd": 5.0,
-          "small": true
-        },
-        {
-          "name": "Zofia",
-          "wr": 67,
-          "rounds": 3,
-          "kd": 5.0,
-          "small": true
-        },
-        {
-          "name": "Twitch",
-          "wr": 0,
-          "rounds": 3,
-          "kd": 1.33,
-          "small": true
-        },
-        {
-          "name": "Gridlock",
-          "wr": 100,
-          "rounds": 1,
-          "kd": 0.0,
           "small": true
         }
       ]
@@ -951,21 +1044,82 @@
     },
     {
       "name": "Calypso Casino",
-      "matches": 1,
+      "matches": 2,
       "seasonWR": 0.0,
-      "kd": 0.6,
-      "atkWR": 25.0,
-      "defWR": 50.0,
+      "kd": 1.3,
+      "atkWR": 37.5,
+      "defWR": 44.4,
       "def": [
         {
           "name": "Bandit",
           "wr": 0,
-          "rounds": 1,
+          "rounds": 2,
           "kd": 0.0,
           "small": true
         },
         {
           "name": "Lesion",
+          "wr": 50,
+          "rounds": 2,
+          "kd": 2.0,
+          "small": true
+        },
+        {
+          "name": "Goyo",
+          "wr": 50,
+          "rounds": 2,
+          "kd": 1.0,
+          "small": true
+        },
+        {
+          "name": "Ela",
+          "wr": 100,
+          "rounds": 1,
+          "kd": 2.0,
+          "small": true
+        }
+      ],
+      "atk": [
+        {
+          "name": "Zofia",
+          "wr": 33,
+          "rounds": 3,
+          "kd": 0.5,
+          "small": true
+        },
+        {
+          "name": "Nomad",
+          "wr": 50,
+          "rounds": 2,
+          "kd": 2.0,
+          "small": true
+        },
+        {
+          "name": "Ash",
+          "wr": 0,
+          "rounds": 1,
+          "kd": 2.0,
+          "small": true
+        }
+      ]
+    },
+    {
+      "name": "Villa",
+      "matches": 1,
+      "seasonWR": 0.0,
+      "kd": 2.0,
+      "atkWR": 40.0,
+      "defWR": 50.0,
+      "def": [
+        {
+          "name": "Thorn",
+          "wr": 100,
+          "rounds": 1,
+          "kd": 1.0,
+          "small": true
+        },
+        {
+          "name": "Bandit",
           "wr": 100,
           "rounds": 1,
           "kd": 1.0,
@@ -973,7 +1127,14 @@
         },
         {
           "name": "Goyo",
-          "wr": 100,
+          "wr": 0,
+          "rounds": 1,
+          "kd": 3.0,
+          "small": true
+        },
+        {
+          "name": "Ela",
+          "wr": 0,
           "rounds": 1,
           "kd": 1.0,
           "small": true
@@ -981,7 +1142,7 @@
       ],
       "atk": [
         {
-          "name": "Zofia",
+          "name": "Gridlock",
           "wr": 50,
           "rounds": 2,
           "kd": 1.0,
@@ -995,42 +1156,33 @@
           "small": true
         }
       ]
-    },
-    {
-      "name": "Oregon",
-      "matches": 1,
-      "seasonWR": 0.0,
-      "kd": 0.33,
-      "atkWR": 0.0,
-      "defWR": 66.7,
-      "def": [
-        {
-          "name": "Thunderbird",
-          "wr": 100,
-          "rounds": 1,
-          "kd": 0.0,
-          "small": true
-        }
-      ],
-      "atk": [
-        {
-          "name": "Gridlock",
-          "wr": 0,
-          "rounds": 1,
-          "kd": 0.0,
-          "small": true
-        },
-        {
-          "name": "Twitch",
-          "wr": 0,
-          "rounds": 1,
-          "kd": 1.0,
-          "small": true
-        }
-      ]
     }
   ],
   "recentMatches": [
+    {
+      "map": "Villa",
+      "w": false,
+      "kd": 2.0,
+      "rp": -32
+    },
+    {
+      "map": "Oregon",
+      "w": true,
+      "kd": 0.8,
+      "rp": 27
+    },
+    {
+      "map": "Calypso Casino",
+      "w": false,
+      "kd": 2.0,
+      "rp": -29
+    },
+    {
+      "map": "Bank",
+      "w": true,
+      "kd": 3.5,
+      "rp": 28
+    },
     {
       "map": "Kafe Dostoyevsky",
       "w": false,
@@ -1126,89 +1278,72 @@
       "w": false,
       "kd": 1.0,
       "rp": -20
-    },
-    {
-      "map": "Coastline",
-      "w": true,
-      "kd": 4.5,
-      "rp": 0
-    },
-    {
-      "map": "Chalet",
-      "w": true,
-      "kd": 4.0,
-      "rp": 0
-    },
-    {
-      "map": "Kafe Dostoyevsky",
-      "w": true,
-      "kd": 1.5,
-      "rp": 0
-    },
-    {
-      "map": "Clubhouse",
-      "w": true,
-      "kd": 1.12,
-      "rp": 0
     }
   ],
   "style": {
-    "rounds": 125,
-    "roundWR": 49.6,
-    "fb": 17,
-    "fd": 13,
-    "openPct": 24.0,
+    "rounds": 154,
+    "roundWR": 50.6,
+    "fb": 20,
+    "fd": 15,
+    "openPct": 22.7,
     "esr": 57.0,
-    "kpr": 0.94,
-    "dpr": 0.74,
-    "apr": 0.22,
-    "hs": 47.0,
+    "kpr": 0.98,
+    "dpr": 0.72,
+    "apr": 0.24,
+    "hs": 50.0,
     "clutchW": 2,
-    "clutchL": 13,
-    "clutchPct": 12.0,
+    "clutchL": 21,
+    "clutchPct": 14.9,
     "clutchBy": [
       [
         1,
-        2
+        3
       ],
       [
         1,
-        2
-      ],
-      [
-        0,
         5
       ],
       [
         0,
-        3
+        7
       ],
       [
         0,
-        3
+        4
+      ],
+      [
+        0,
+        4
       ]
     ],
     "multi": [
-      18,
-      9,
-      4,
+      23,
+      11,
+      6,
       0
     ],
-    "multiRounds": 31,
-    "multiPct": 24.8,
-    "atkRoundWR": 53.8,
+    "multiRounds": 40,
+    "multiPct": 26.0,
+    "atkRoundWR": 54.4,
     "atkRounds": [
-      35,
-      65
+      43,
+      79
     ],
-    "defRoundWR": 45.0,
+    "defRoundWR": 46.7,
     "defRounds": [
-      27,
-      60
+      35,
+      75
     ]
   },
   "opsMaps": {
     "Ash": [
+      [
+        "Coastline",
+        3,
+        3,
+        2,
+        2
+      ],
       [
         "Nighthaven Labs",
         2,
@@ -1222,6 +1357,20 @@
         2,
         5,
         1
+      ],
+      [
+        "Bank",
+        2,
+        2,
+        6,
+        0
+      ],
+      [
+        "Calypso Casino",
+        1,
+        0,
+        2,
+        0
       ],
       [
         "Lair",
@@ -1236,22 +1385,29 @@
         0,
         2,
         3
-      ],
-      [
-        "Coastline",
-        3,
-        3,
-        2,
-        2
       ]
     ],
     "Zofia": [
       [
-        "Calypso Casino",
+        "Clubhouse",
+        3,
+        1,
+        5,
+        3
+      ],
+      [
+        "Kafe Dostoyevsky",
+        3,
         2,
-        1,
-        1,
+        5,
         1
+      ],
+      [
+        "Calypso Casino",
+        3,
+        1,
+        1,
+        2
       ],
       [
         "Border",
@@ -1266,19 +1422,42 @@
         1,
         1,
         0
-      ],
+      ]
+    ],
+    "Nomad": [
       [
-        "Clubhouse",
-        3,
-        1,
-        5,
-        3
-      ],
-      [
-        "Kafe Dostoyevsky",
+        "Border",
         3,
         2,
-        5,
+        4,
+        2
+      ],
+      [
+        "Kanal",
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        "Villa",
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        "Coastline",
+        3,
+        2,
+        4,
+        1
+      ],
+      [
+        "Calypso Casino",
+        2,
+        1,
+        2,
         1
       ]
     ],
@@ -1289,6 +1468,13 @@
         0,
         4,
         1
+      ],
+      [
+        "Villa",
+        1,
+        1,
+        1,
+        0
       ],
       [
         "Lair",
@@ -1326,72 +1512,7 @@
         1
       ]
     ],
-    "Nomad": [
-      [
-        "Calypso Casino",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Border",
-        3,
-        2,
-        4,
-        2
-      ],
-      [
-        "Kanal",
-        1,
-        1,
-        1,
-        0
-      ],
-      [
-        "Coastline",
-        3,
-        2,
-        4,
-        1
-      ]
-    ],
     "Bandit": [
-      [
-        "Kanal",
-        1,
-        1,
-        1,
-        1
-      ],
-      [
-        "Kafe Dostoyevsky",
-        1,
-        1,
-        1,
-        1
-      ],
-      [
-        "Chalet",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Coastline",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Calypso Casino",
-        1,
-        0,
-        0,
-        1
-      ],
       [
         "Border",
         1,
@@ -1405,65 +1526,26 @@
         1,
         1,
         0
-      ]
-    ],
-    "Thunderbird": [
-      [
-        "Coastline",
-        2,
-        1,
-        5,
-        2
       ],
       [
-        "Oregon",
+        "Kanal",
         1,
         1,
-        0,
+        1,
         1
       ],
       [
-        "Nighthaven Labs",
+        "Villa",
         1,
         1,
         1,
-        0
+        1
       ],
       [
         "Kafe Dostoyevsky",
-        2,
-        2,
-        4,
-        1
-      ]
-    ],
-    "Lesion": [
-      [
-        "Kafe Dostoyevsky",
-        1,
-        0,
-        0,
-        1
-      ],
-      [
-        "Coastline",
-        2,
-        1,
-        3,
-        1
-      ],
-      [
-        "Calypso Casino",
         1,
         1,
         1,
-        0
-      ],
-      [
-        "Clubhouse",
-        1,
-        0,
-        0,
         1
       ],
       [
@@ -1472,6 +1554,20 @@
         0,
         0,
         1
+      ],
+      [
+        "Coastline",
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        "Calypso Casino",
+        2,
+        0,
+        0,
+        2
       ]
     ],
     "Gridlock": [
@@ -1509,32 +1605,60 @@
         0,
         0,
         2
+      ],
+      [
+        "Villa",
+        2,
+        1,
+        1,
+        1
       ]
     ],
-    "Twitch": [
+    "Lesion": [
       [
-        "Coastline",
+        "Calypso Casino",
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        "Clubhouse",
         1,
         0,
         0,
         1
       ],
       [
-        "Oregon",
+        "Chalet",
         1,
         0,
-        1,
+        0,
         1
       ],
       [
         "Kafe Dostoyevsky",
-        3,
+        1,
         0,
-        4,
-        3
+        0,
+        1
+      ],
+      [
+        "Coastline",
+        2,
+        1,
+        3,
+        1
       ]
     ],
     "Goyo": [
+      [
+        "Villa",
+        1,
+        0,
+        3,
+        1
+      ],
       [
         "Lair",
         2,
@@ -1551,10 +1675,10 @@
       ],
       [
         "Calypso Casino",
+        2,
         1,
         1,
-        1,
-        0
+        1
       ],
       [
         "Kafe Dostoyevsky",
@@ -1563,12 +1687,72 @@
         0,
         1
       ]
+    ],
+    "Ela": [
+      [
+        "Villa",
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        "Lair",
+        2,
+        0,
+        1,
+        2
+      ],
+      [
+        "Oregon",
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        "Kanal",
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "Calypso Casino",
+        1,
+        1,
+        2,
+        0
+      ]
+    ],
+    "Twitch": [
+      [
+        "Kafe Dostoyevsky",
+        3,
+        0,
+        4,
+        3
+      ],
+      [
+        "Coastline",
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        "Oregon",
+        2,
+        0,
+        3,
+        1
+      ]
     ]
   },
   "rpRate": {
-    "win": 27.8,
+    "win": 27.7,
     "loss": -30.6,
-    "n": 16
+    "n": 20
   },
   "tilt": {
     "afterLoss": [
@@ -1577,18 +1761,18 @@
     ],
     "afterWin": [
       4,
-      8
+      10
     ],
-    "sessions": 8,
-    "matches": 21,
+    "sessions": 10,
+    "matches": 25,
     "byGame": [
       [
-        4,
-        8
+        6,
+        10
       ],
       [
         3,
-        5
+        7
       ],
       [
         1,
@@ -1609,12 +1793,12 @@
         6
       ],
       "noite": [
-        2,
-        5
+        4,
+        8
       ],
       "madrugada": [
         4,
-        10
+        11
       ]
     }
   },
@@ -1627,17 +1811,17 @@
       0
     ],
     "together": [
-      9,
-      21,
-      118,
-      93,
-      -198
+      11,
+      25,
+      151,
+      111,
+      -204
     ],
     "with": {
-      "laprufer": 21,
-      "superallfa": 14
+      "laprufer": 25,
+      "superallfa": 18
     },
-    "n": 21,
+    "n": 25,
     "perFriend": {
       "laprufer": [
         0,
@@ -1649,174 +1833,174 @@
       ]
     },
     "trio": [
-      9,
-      14
+      11,
+      18
     ]
   },
   "coach": {
-    "matches": 21,
-    "rounds": 125,
+    "matches": 25,
+    "rounds": 154,
     "lastAlive": {
       "atk": [
-        5,
-        38
+        11,
+        44
       ],
       "def": [
-        10,
-        36
+        12,
+        44
       ]
     },
     "lastAliveRef": {
       "atk": [
-        27,
-        97
+        33,
+        120
       ],
       "def": [
-        32,
-        111
+        39,
+        138
       ]
     },
     "firstDeath": {
       "atk": [
         15,
-        65
+        79
       ],
       "def": [
-        7,
-        60
+        9,
+        75
       ]
     },
     "firstDeathRef": {
       "atk": [
-        33,
-        226
+        39,
+        272
       ],
       "def": [
-        31,
-        216
+        33,
+        261
       ]
     },
     "alone": {
       "atk": [
         1,
-        5,
+        11,
         2.8
       ],
       "def": [
         1,
-        10,
-        3.4
+        12,
+        3.2
       ]
     },
     "sideRounds": {
       "atk": [
-        35,
-        65
+        43,
+        79
       ],
       "def": [
-        27,
-        60
+        35,
+        75
       ]
     },
     "hardBreach": {
       "with": [
-        21,
-        41
+        25,
+        51
       ],
       "without": [
-        14,
-        24
+        18,
+        28
       ],
       "self": [
-        2,
-        3
+        4,
+        6
       ]
     },
     "opening": {
       "kill": [
-        48,
-        63
+        56,
+        75
       ],
       "death": [
-        14,
-        62
+        22,
+        79
       ]
     },
     "multi": {
       "twoPlus": [
-        22,
-        31
+        28,
+        40
       ],
       "oneOrLess": [
-        40,
-        94
+        50,
+        114
       ]
     },
     "kills": {
-      "total": 118,
-      "lostRounds": 40,
-      "alone": 15,
-      "aloneLost": 12
+      "total": 151,
+      "lostRounds": 50,
+      "alone": 17,
+      "aloneLost": 14
     },
     "trades": {
-      "mateDeaths": 353,
-      "byMe": 42,
-      "byOthers": 67,
-      "myDeaths": 93,
-      "meTraded": 26
+      "mateDeaths": 435,
+      "byMe": 50,
+      "byOthers": 83,
+      "myDeaths": 111,
+      "meTraded": 29
     },
     "states": {
       "5v4": [
-        48,
-        63
+        56,
+        75
       ],
       "4v4": [
-        33,
-        62
+        42,
+        77
       ],
       "4v5": [
-        14,
-        62
+        22,
+        79
       ],
       "5v3": [
-        25,
-        28
-      ],
-      "3v5": [
-        4,
+        31,
         35
       ],
+      "3v5": [
+        5,
+        42
+      ],
       "3v3": [
-        22,
-        36
+        30,
+        52
       ],
       "2v2": [
-        16,
-        27
+        18,
+        34
       ]
     },
     "killTiming": {
       "meEarly": [
-        28,
-        118
+        38,
+        151
       ],
       "meLate": [
-        33,
-        118
+        45,
+        151
       ],
       "refEarly": [
-        138,
-        497
+        168,
+        607
       ],
       "refLate": [
-        160,
-        497
+        194,
+        607
       ]
     },
     "score": {
       "led20": [
-        6,
-        6
+        7,
+        7
       ],
       "trail02": [
         0,
@@ -1824,39 +2008,39 @@
       ],
       "ot": [
         1,
-        6
+        8
       ],
       "otRounds": [
-        5,
-        16
+        7,
+        22
       ]
     },
     "pressure": {
       "mine": [
-        9,
-        21
+        11,
+        29
       ],
       "theirs": [
-        11,
-        23
+        13,
+        27
       ]
     },
     "decisive": {
       "part": [
-        45,
-        46
+        57,
+        58
       ],
       "partNormal": [
-        77,
-        79
+        94,
+        96
       ],
       "partRef": [
-        153,
-        165
+        191,
+        205
       ],
       "withFace": [
-        20,
-        45
+        26,
+        57
       ],
       "noFace": [
         1,
@@ -1865,41 +2049,41 @@
     },
     "advantage": {
       "any": [
-        62,
-        86
+        78,
+        109
       ],
       "plus2": [
-        54,
-        63
+        69,
+        79
       ],
       "enemy": [
-        63,
-        86
+        75,
+        108
       ],
-      "lost": 24,
+      "lost": 31,
       "lostMe": {
-        "ghost": 3,
-        "died": 21,
-        "diedDry": 19,
-        "kill": 0
+        "ghost": 4,
+        "died": 25,
+        "diedDry": 23,
+        "kill": 2
       },
       "lostTeamDeaths": [
-        88,
-        102
+        109,
+        130
       ]
     },
     "postClutch": {
       "afterLost": [
-        3,
-        10
+        7,
+        17
       ],
       "afterWon": [
         1,
         2
       ],
       "afterAnyLost": [
-        23,
-        51
+        28,
+        62
       ]
     },
     "noKill": {
@@ -1908,67 +2092,67 @@
         3
       ],
       "died": [
-        12,
-        52
+        16,
+        63
       ],
       "diedWithKill": [
-        18,
-        41
+        21,
+        48
       ]
     },
     "rival": {
       "with": [
-        3,
-        10
+        4,
+        12
       ],
       "without": [
-        6,
-        11
+        7,
+        13
       ]
     },
     "teams": {
-      "meRP": 3601,
-      "matesRP": 3279,
-      "enemiesRP": 3255,
+      "meRP": 3588,
+      "matesRP": 3276,
+      "enemiesRP": 3262,
       "matesKD": 0.9,
-      "enemiesKD": 1.01,
-      "teamKills": 439,
-      "enemyKills": 446
+      "enemiesKD": 0.99,
+      "teamKills": 547,
+      "enemyKills": 546
     },
     "clutchBy": [
       [
         1,
-        2
+        3
       ],
       [
         1,
-        2
-      ],
-      [
-        0,
         5
       ],
       [
         0,
-        3
+        7
       ],
       [
         0,
-        3
+        4
+      ],
+      [
+        0,
+        4
       ]
     ],
     "clutchByRef": [
       [
-        9,
-        12
+        11,
+        15
       ],
       [
-        7,
-        13
+        8,
+        15
       ],
       [
-        2,
-        14
+        3,
+        21
       ],
       [
         0,
@@ -1976,47 +2160,65 @@
       ],
       [
         0,
-        9
+        10
       ]
     ],
     "refLabel": "outros jogadores com K/D 1,2+ nessas mesmas partidas",
     "opsRole": {
-      "Ash": [
-        17,
-        11,
+      "Thorn": [
+        10,
         5,
+        2,
+        1,
+        3,
         4,
-        6,
+        14
+      ],
+      "Ash": [
+        20,
+        13,
+        8,
         4,
-        17
+        7,
+        7,
+        25
       ],
       "Zofia": [
-        10,
+        11,
         6,
         4,
         2,
         3,
         4,
         12
+      ],
+      "Nomad": [
+        10,
+        6,
+        5,
+        0,
+        1,
+        3,
+        11
       ]
     },
     "lobby": {
       "randomKD": [
-        218,
-        224,
-        0.97
+        276,
+        262,
+        1.05
       ],
       "randomFK": [
-        29,
-        29
+        33,
+        30
       ],
       "enemyFK": [
-        62,
-        63
+        79,
+        75
       ],
       "hold": [
-        8,
-        11
+        10,
+        15
       ],
       "fold": [
         1,
@@ -2024,34 +2226,34 @@
       ],
       "meTop": [
         5,
-        9
+        11
       ],
       "meNotTop": [
-        4,
-        12
+        6,
+        14
       ],
-      "rpEdge": 309,
-      "rpEdgeWith": 309,
+      "rpEdge": 299,
+      "rpEdgeWith": 299,
       "rpEdgeSolo": null,
       "friends": {
         "laprufer": {
-          "w": 9,
-          "n": 21,
-          "k": 61,
-          "d": 87,
-          "kd": 0.7,
-          "fk": 10,
-          "fd": 9,
+          "w": 11,
+          "n": 25,
+          "k": 70,
+          "d": 110,
+          "kd": 0.64,
+          "fk": 13,
+          "fd": 21,
           "clutch": 2
         },
         "superallfa": {
-          "w": 9,
-          "n": 14,
-          "k": 42,
-          "d": 45,
-          "kd": 0.93,
-          "fk": 7,
-          "fd": 11,
+          "w": 11,
+          "n": 18,
+          "k": 50,
+          "d": 66,
+          "kd": 0.76,
+          "fk": 9,
+          "fd": 13,
           "clutch": 2
         }
       }
@@ -2061,83 +2263,83 @@
       "min": 100,
       "me": {
         "atk": {
-          "n": 65,
-          "ok": 13,
+          "n": 79,
+          "ok": 15,
           "od": 10,
           "tfd": 15,
-          "close": 14,
-          "surv": 20,
-          "kills": 61,
-          "deaths": 45,
-          "traded": 12
+          "close": 21,
+          "surv": 28,
+          "kills": 83,
+          "deaths": 51,
+          "traded": 14
         },
         "def": {
-          "n": 60,
-          "ok": 4,
-          "od": 3,
-          "tfd": 7,
-          "close": 16,
-          "surv": 12,
-          "kills": 57,
-          "deaths": 48,
-          "traded": 14
+          "n": 75,
+          "ok": 5,
+          "od": 5,
+          "tfd": 9,
+          "close": 19,
+          "surv": 15,
+          "kills": 68,
+          "deaths": 60,
+          "traded": 15
         }
       },
       "ref": {
         "atk": {
-          "n": 560,
-          "ok": 56,
-          "od": 46,
-          "tfd": 100,
-          "close": 106,
-          "surv": 182,
-          "kills": 411,
-          "deaths": 378,
-          "traded": 118
+          "n": 691,
+          "ok": 71,
+          "od": 58,
+          "tfd": 127,
+          "close": 124,
+          "surv": 219,
+          "kills": 497,
+          "deaths": 472,
+          "traded": 145
         },
         "def": {
-          "n": 565,
-          "ok": 52,
-          "od": 66,
-          "tfd": 115,
-          "close": 87,
-          "surv": 145,
-          "kills": 362,
-          "deaths": 420,
-          "traded": 116
+          "n": 695,
+          "ok": 63,
+          "od": 81,
+          "tfd": 141,
+          "close": 109,
+          "surv": 179,
+          "kills": 451,
+          "deaths": 516,
+          "traded": 135
         }
       },
       "mix": {
         "atk": {
           "entrada": [
-            31,
-            20
+            35,
+            22
           ],
           "suporte": [
-            21,
-            9
+            26,
+            11
           ],
           "info": [
-            10,
-            4
+            12,
+            6
           ],
           "breach": [
-            3,
-            2
+            6,
+            4
           ]
         },
         "def": {
           "ancora": [
-            38,
-            19
+            48,
+            24
           ],
           "roam": [
-            20,
-            8
+            24,
+            10
           ],
           "info": [
-            2,
-            0
+            3,
+            1
           ]
         }
       },
@@ -2145,27 +2347,33 @@
         "atk": [
           [
             "Ash",
-            17,
-            11,
-            17
+            20,
+            13,
+            25
           ],
           [
             "Zofia",
-            10,
+            11,
             6,
             12
           ],
           [
             "Nomad",
-            8,
-            5,
-            9
+            10,
+            6,
+            11
           ],
           [
             "Gridlock",
+            8,
+            3,
+            3
+          ],
+          [
+            "Twitch",
             6,
-            2,
-            2
+            0,
+            7
           ],
           [
             "IQ",
@@ -2174,42 +2382,48 @@
             6
           ],
           [
-            "Twitch",
+            "Jackal",
             5,
-            0,
-            5
+            3,
+            2
           ],
           [
             "Hibana",
             3,
             2,
             1
-          ],
-          [
-            "Jackal",
-            3,
-            1,
-            1
           ]
         ],
         "def": [
           [
             "Thorn",
-            9,
-            4,
-            13
+            10,
+            5,
+            14
           ],
           [
             "Bandit",
+            9,
+            5,
+            5
+          ],
+          [
+            "Goyo",
             7,
-            4,
-            4
+            2,
+            6
           ],
           [
             "Lesion",
-            6,
+            7,
             2,
-            4
+            5
+          ],
+          [
+            "Ela",
+            6,
+            3,
+            5
           ],
           [
             "Thunderbird",
@@ -2218,59 +2432,77 @@
             10
           ],
           [
-            "Goyo",
+            "Mute",
             5,
             2,
-            3
-          ],
-          [
-            "Ela",
-            4,
-            2,
-            2
-          ],
-          [
-            "Mute",
-            4,
-            1,
             7
           ],
           [
-            "Sentry",
+            "Melusi",
+            4,
             3,
-            0,
-            1
+            2
           ]
         ]
       }
     },
     "trend": {
       "last": {
-        "w": 5,
+        "w": 6,
         "n": 15,
-        "kd": 1.03,
+        "kd": 1.31,
         "esr": [
-          10,
-          19
+          11,
+          20
         ],
-        "rp": -11.9
+        "rp": -7.3
       },
       "rest": {
-        "w": 4,
-        "n": 6,
-        "kd": 1.82,
+        "w": 5,
+        "n": 10,
+        "kd": 1.42,
         "esr": [
-          7,
-          11
+          9,
+          15
         ],
-        "rp": -3.3
+        "rp": -9.4
       }
     }
   },
   "mapOps": {
-    "rounds": 125,
+    "rounds": 154,
     "skip": 0,
     "maps": {
+      "Bank": {
+        "d": {
+          "Melusi": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "Solis": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "Wamai": [
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "a": {
+          "Ash": [
+            2,
+            2,
+            6,
+            0
+          ]
+        }
+      },
       "Border": {
         "d": {
           "Azami": [
@@ -2316,22 +2548,34 @@
       "Calypso Casino": {
         "d": {
           "Bandit": [
-            1,
+            2,
             0,
             0,
-            1
+            2
           ],
           "Goyo": [
+            2,
             1,
             1,
-            1,
-            0
+            1
           ],
           "Lesion": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "Ela": [
             1,
             1,
-            1,
+            2,
             0
+          ],
+          "Smoke": [
+            1,
+            1,
+            0,
+            1
           ],
           "Valkyrie": [
             1,
@@ -2342,18 +2586,30 @@
         },
         "a": {
           "Zofia": [
-            2,
+            3,
             1,
             1,
-            1
-          ],
-          "Dokkaebi": [
-            1,
-            0,
-            0,
-            1
+            2
           ],
           "Nomad": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "Ace": [
+            1,
+            1,
+            3,
+            0
+          ],
+          "Ash": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "Dokkaebi": [
             1,
             0,
             0,
@@ -2789,16 +3045,22 @@
       },
       "Oregon": {
         "d": {
+          "Melusi": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "Mute": [
+            2,
+            1,
+            1,
+            2
+          ],
           "Ela": [
             1,
             1,
             0,
-            1
-          ],
-          "Mute": [
-            1,
-            0,
-            1,
             1
           ],
           "Thunderbird": [
@@ -2809,6 +3071,18 @@
           ]
         },
         "a": {
+          "Jackal": [
+            2,
+            2,
+            1,
+            2
+          ],
+          "Twitch": [
+            2,
+            0,
+            3,
+            1
+          ],
           "Gridlock": [
             1,
             0,
@@ -2820,11 +3094,53 @@
             0,
             0,
             1
+          ]
+        }
+      },
+      "Villa": {
+        "d": {
+          "Bandit": [
+            1,
+            1,
+            1,
+            1
           ],
-          "Twitch": [
+          "Ela": [
             1,
             0,
             1,
+            1
+          ],
+          "Goyo": [
+            1,
+            0,
+            3,
+            1
+          ],
+          "Thorn": [
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "a": {
+          "Gridlock": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "Thermite": [
+            2,
+            1,
+            5,
+            1
+          ],
+          "Nomad": [
+            1,
+            0,
+            0,
             1
           ]
         }

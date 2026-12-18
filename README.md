@@ -48,10 +48,10 @@ score = (adjWR - baseWR) + (adjKD - baseKD) * 12
 - Mapa sem entrada no playbook cai no `default`.
 - **Pendente/upgrade:** callouts específicos por site exigem uma rodada de pesquisa por mapa antes de entrar.
 
-## Jogadores carregados (coleta de 16/12/2026, os três completos: kill feed + mapas por operador)
-- **superallfa** — Y11S4 (em andamento, Platina IV, 3.132 RP; pico 3.162 = Platina IV) · Y11S3 (fechada, Ouro I, 2.970 RP; pico 3.008 = Platina V) · Y11S2 · Y11S1 · Y10S4. Meta: Platina.
-- **laprufer** — Y11S4 (em andamento, Platina III, 3.259 RP; pico 3.290 = Platina III) · Y11S3 (fechada, Platina III, 3.208 RP; pico 3.658 = Esmeralda IV) · Y11S2 · Y11S1.
-- **brunoprufer** — Y11S4 (em andamento, Esmeralda V, 3.522 RP; pico 3.720 = Esmeralda III) · Y11S3 (fechada, Esmeralda II, 3.870 RP; pico 3.936 = Esmeralda I) · Y11S2 · Y11S1.
+## Jogadores carregados (coleta de 18/12/2026, os três completos: kill feed + mapas por operador)
+- **superallfa** — Y11S4 (em andamento, Platina IV, 3.129 RP; pico 3.187 = Platina IV) · Y11S3 (fechada, Ouro I, 2.970 RP; pico 3.008 = Platina V) · Y11S2 · Y11S1 · Y10S4. Meta: Platina.
+- **laprufer** — Y11S4 (em andamento, Platina III, 3.226 RP; pico 3.290 = Platina III) · Y11S3 (fechada, Platina III, 3.208 RP; pico 3.658 = Esmeralda IV) · Y11S2 · Y11S1.
+- **brunoprufer** — Y11S4 (em andamento, Esmeralda V, 3.516 RP; pico 3.720 = Esmeralda III) · Y11S3 (fechada, Esmeralda II, 3.870 RP; pico 3.936 = Esmeralda I) · Y11S2 · Y11S1.
 - Os três têm, na Y11S3 e na Y11S4, o kill feed das partidas (diagnóstico round a round no Coach) e o mapa de cada um dos
   10 operadores mais jogados (card do mapa com o histórico real do jogador). Y11S2 segue só com os números do tracker.
 - **Y11S4 = só o Flex.** Desde a Y11S4 o ranqueado tem duas filas, Solo/Duo e Flex, cada uma com seu rank. O filtro
